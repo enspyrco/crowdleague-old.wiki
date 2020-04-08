@@ -6,6 +6,8 @@ Pilot is (I think?) an alias for the `upload_to_testflight` action.
 
 [upload_to_testflight - fastlane docs](https://docs.fastlane.tools/actions/upload_to_testflight/)
 
+[App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961)
+
 
 ## Android 
 
