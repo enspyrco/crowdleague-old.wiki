@@ -2,9 +2,11 @@
 
 ## iOS 
 
-Pilot is (I think?) an alias for the `upload_to_testflight` action.
+[deliver](https://docs.fastlane.tools/actions/deliver) is an alias for the `upload_to_app_store` action.
 
-[upload_to_testflight - fastlane docs](https://docs.fastlane.tools/actions/upload_to_testflight/)
+See also: 
+- [upload_to_testflight - fastlane docs](https://docs.fastlane.tools/actions/upload_to_testflight/)
+- [deliver > firewall-issues](https://docs.fastlane.tools/actions/deliver/#firewall-issues)
 
 [App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961)
 
