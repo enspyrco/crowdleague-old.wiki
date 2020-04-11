@@ -24,9 +24,9 @@ Summary
 - create a firebase_messaging object and configure it with relevant callbacks 
 - check for user permissions 
 
-- don't bother with the last step, as : 
-> After that, add the following lines to the (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions method in the AppDelegate.m/AppDelegate.swift of your iOS project.
-
+- don't bother with the last step: 
+> add the following lines to the (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions method in the AppDelegate.m/AppDelegate.swift of your iOS project.
+as the line was already added in step 4 when following [Upload your APNs certificate](https://firebase.google.com/docs/cloud-messaging/ios/client#upload_your_apns_certificate)
 
 ## Resources
 - [FCM Push Notifications for Flutter](https://fireship.io/lessons/flutter-push-notifications-fcm-guide/)
