@@ -10,3 +10,9 @@ When switching from having XCode `Automatically manage signing` to using Match, 
   - the solution is to find the offending Certificate (the name will be in the error) and delete the older one 
   - restart XCode and all should be good 
 
+## Building 
+
+### Slow builds on iOS 
+
+[[cloud_firestore] Xcode build extremely slow · Issue #349 · FirebaseExtended/flutterfire](https://github.com/FirebaseExtended/flutterfire/issues/349)
+- some helpful tips at the end 
