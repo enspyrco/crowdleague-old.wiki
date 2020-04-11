@@ -15,4 +15,6 @@ When switching from having XCode `Automatically manage signing` to using Match, 
 ### Slow builds on iOS 
 
 [[cloud_firestore] Xcode build extremely slow · Issue #349 · FirebaseExtended/flutterfire](https://github.com/FirebaseExtended/flutterfire/issues/349)
-- some helpful tips at the end 
+- Incremental Installation: [CocoaPods 1.7.0 Beta! - CocoaPods Blog](http://blog.cocoapods.org/CocoaPods-1.7.0-beta/) 
+- Pre-compiling dependencies: [CocoaPods Guides - Pre-compiling dependencies](https://guides.cocoapods.org/plugins/pre-compiling-dependencies.html) 
+
