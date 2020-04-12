@@ -41,10 +41,19 @@ as the line was already added in the previous step ([Upload your APNs certificat
 
 # Issues 
 
-Was getting this exception
+### FlutterPluginRegistry cannot be cast to FlutterEngine
+
+Initially we were getting this exception in Android
 ```sh
 E/MethodChannel#plugins.flutter.io/firebase_messaging(21240): java.lang.ClassCastException: io.flutter.app.FlutterPluginRegistry cannot be cast to io.flutter.embedding.engine.FlutterEngine
 ```
-so created a separate FirebaseCloudMessagingPluginRegistrant object as described in [this comment](https://github.com/FirebaseExtended/flutterfire/issues/2223#issuecomment-603858526) 
+so I created a separate FirebaseCloudMessagingPluginRegistrant object as described in [this comment](https://github.com/FirebaseExtended/flutterfire/issues/2223#issuecomment-603858526) 
 - that fixed the problem 
 - seems to be due to converting the Application.java to kotlin 
+
+### MissingPluginException: FcmDartService#start
+
+[[firebase_messaging] Unhandled Exception: MissingPluginException(No implementation found for method FcmDartService#start on channel plugins.flutter.io/firebase_messaging) #0 MethodChannel.invokeMethod (package:flutter/src/services/platform_channel.dart:319:7) · Issue #1695 · FirebaseExtended/flutterfire](https://github.com/FirebaseExtended/flutterfire/issues/1695)
+- a workaround is to only set a backgroundMessageHandler callback on Android 
+- there is a PR up with a fix of not using the callback on iOS 
+- I decided not to use the workaround for and see if the fix lands soon - it's a non-fatal exceptional so we can set the debugger to not catch exceptions, or just keep hitting continue 
