@@ -28,24 +28,6 @@ For the list the parameters we can use, see [supply - fastlane docs](https://doc
 
 - [Using fastlane match with existing certificates without revoking them](https://medium.com/@jonathancardoso/using-fastlane-match-with-existing-certificates-without-revoking-them-a325be69dac6)
 
-
-## Issues 
-
-### Revoked Certificate on fastlane match development/appstore 
-
-If you see: 
-
-> Certificate '...' (stored in your storage) is not available on the Developer Portal
-> for the user user@abc.com
-> Make sure to use the same user and team every time you run 'match' for this
-> Git repository. This might be caused by revoking the certificate on the Dev Portal
-
-You can go to the relevant repo/bucket and delete the mentioned Certificate then run (eg) `fastlane match development`
-- more info: 
-  - [How to Renew Cert for Fastlane Match | @samwize](https://samwize.com/2019/05/02/how-to-renew-cert-for-fastlane-match/) 
-  - [What should I do with fastlane match after certificate revoked?](https://stackoverflow.com/a/37520536/1992736) 
-  - [Provisioning profile 'xxxxxxx' is not available on the Developer Portal · Issue #4621 · fastlane/fastlane](https://github.com/fastlane/fastlane/issues/4621) 
-
 # Screenshots 
 
 screenshots [pub](https://pub.dev/packages/screenshots) | [repo](https://github.com/mmcc007/screenshots)
