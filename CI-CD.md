@@ -49,7 +49,7 @@ From the project dir, run:
 screeenshots
 ```
 
-## Issues 
+## Local Issues 
 
 ### Simulator doesn't start automatically 
 
@@ -57,3 +57,23 @@ I am still sometimes having this problem, despite the fix working for others:
 [Cannot start the IOS simulator · Issue #169 · mmcc007/screenshots](https://github.com/mmcc007/screenshots/issues/169)
 
 For now, I am just starting the simulator before running `screenshots`, but we may need to address the problem before adding to the CD 
+
+## CD Issues 
+
+### Android Emulator 
+
+
+Maybe try to build Android on Mac, there seems to be an Android Emulator on macOS (under Android Utils): 
+[virtual-environments/macos-10.15](https://github.com/actions/virtual-environments/blob/master/images/macos/macos-10.15-Readme.md) 
+
+
+There is an [Android Emulator Runner | Action](https://github.com/marketplace/actions/android-emulator-runner) but it recommends being run on Mac and threw errors when I tried it on Ubuntu 
+
+### Runing screenshots on iOS 
+
+```sh
+Warning: Pub installs executables into $HOME/hostedtoolcache/flutter/1.18.0-dev.5.0-dev/x64/.pub-cache/bin, which is not on your path.
+You can fix that by adding this to your shells config file (.bashrc, .bash_profile, etc.):
+  export PATH="$PATH":"$HOME/hostedtoolcache/flutter/1.18.0-dev.5.0-dev/x64/.pub-cache/bin"
+```
+
