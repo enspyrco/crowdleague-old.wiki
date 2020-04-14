@@ -28,6 +28,15 @@ For the list the parameters we can use, see [supply - fastlane docs](https://doc
 
 - [Using fastlane match with existing certificates without revoking them](https://medium.com/@jonathancardoso/using-fastlane-match-with-existing-certificates-without-revoking-them-a325be69dac6)
 
+## Issues 
+
+### Provisioning Profile does not contain Certificate 
+
+- possibly due to having 2 projects using the same Distribution Certificate (same name anyway)
+- nuking and starting again with (eg.) `fastlane match development` seems to make the first project (the first one to have Profiles and Certs created) work and the second project not work 
+- for the Development Profile, specifically setting the Code Signing Identity to use the missing Certificate fixes the problem 
+- however this didn't seem to work for the Release Certificate, but maybe only because XCode is only recognising one of the Distribution Certificates as they have the same name
+
 # Screenshots 
 
 screenshots [pub](https://pub.dev/packages/screenshots) | [repo](https://github.com/mmcc007/screenshots)
