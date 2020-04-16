@@ -1,12 +1,21 @@
-# Distributing Apps
+# Deploying 
 
 ## iOS 
 
-[App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961)
+- incrementing the build-number is enough to allow a new upload
+
+
+
+# Distributing
+
+## iOS 
 
 ### Internal Testing 
 
-- incrementing the build-number is enough to allow a new upload
+Go to [App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961) and: 
+- [Provide missing Compliance](https://docs.google.com/document/d/1z3oXBUO9mUXJDlUAiXbX0D1CZodKB-wCMd9-t-sCQ44/edit)  
+- If required, add testers → Click on “App Store Connect Users” → Click ‘+’ 
+
 
 ### Beta Testing 
 
