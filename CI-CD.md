@@ -1,3 +1,13 @@
+# Distributing 
+
+## iOS 
+
+- incrementing the build-number is enough to allow a new upload 
+
+## Android 
+
+- we need to increment the version for a new upload 
+
 # Fastlane 
 
 ## iOS 
