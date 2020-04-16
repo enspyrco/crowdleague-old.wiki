@@ -4,15 +4,25 @@
 
 [App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961)
 
-- incrementing the build-number is enough to allow a new upload 
+### Internal Testing 
+
+- incrementing the build-number is enough to allow a new upload
+
+### Beta Testing 
+
+Complete Test Information: [App Store Connect > Test Information](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961/testflight?section=testinformation)
 
 ## Android 
 
 [App releases - CrowdLeague - Google Play Console](https://play.google.com/apps/publish/?account=6095168526928626772#ManageReleasesPlace:p=co.enspyr.crowdleague1&appid=4973683335528364155) 
 
+### Internal Testing 
+
 [Set up an open, closed, or internal test - Play Console Help](https://support.google.com/googleplay/android-developer/answer/3131213?hl=en) 
 
 - we need to increment the version for a new upload 
+
+### Beta Testing
 
 # Fastlane Setup
 
