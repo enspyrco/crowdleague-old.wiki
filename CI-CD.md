@@ -1,14 +1,20 @@
-# Distributing 
+# Distributing Apps
 
 ## iOS 
+
+[App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961)
 
 - incrementing the build-number is enough to allow a new upload 
 
 ## Android 
 
+[App releases - CrowdLeague - Google Play Console](https://play.google.com/apps/publish/?account=6095168526928626772#ManageReleasesPlace:p=co.enspyr.crowdleague1&appid=4973683335528364155) 
+
+[Set up an open, closed, or internal test - Play Console Help](https://support.google.com/googleplay/android-developer/answer/3131213?hl=en) 
+
 - we need to increment the version for a new upload 
 
-# Fastlane 
+# Fastlane Setup
 
 ## iOS 
 
@@ -18,27 +24,19 @@ See also:
 - [upload_to_testflight - fastlane docs](https://docs.fastlane.tools/actions/upload_to_testflight/)
 - [deliver > firewall-issues](https://docs.fastlane.tools/actions/deliver/#firewall-issues)
 
-[App Store Connect](https://appstoreconnect.apple.com/WebObjects/iTunesConnect.woa/ra/ng/app/1506440961)
-
-
 ## Android 
 
 Supply is an alias for the `upload_to_play_store` action.
 
 For the list the parameters we can use, see [supply - fastlane docs](https://docs.fastlane.tools/actions/supply/)
 
-[Set up an open, closed, or internal test - Play Console Help](https://support.google.com/googleplay/android-developer/answer/3131213?hl=en) 
+## Match 
 
-[App releases - CrowdLeague - Google Play Console](https://play.google.com/apps/publish/?account=6095168526928626772#ManageReleasesPlace:p=co.enspyr.crowdleague1&appid=4973683335528364155) 
-
-
-# Match 
-
-## Useful References 
+### Useful References 
 
 - [Using fastlane match with existing certificates without revoking them](https://medium.com/@jonathancardoso/using-fastlane-match-with-existing-certificates-without-revoking-them-a325be69dac6)
 
-## Issues 
+### Issues 
 
 ### Provisioning Profile does not contain Certificate 
 
