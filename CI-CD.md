@@ -1,10 +1,17 @@
+# Building 
+
+Fastlane deploy, and maybe build too, has had issues. I've considered ditching it (for now I'll continue with the build I think but collecting information here): 
+
+[Technical Note TN2339: Building from the Command Line with Xcode FAQ](https://developer.apple.com/library/archive/technotes/tn2339/_index.html)
+
 # Deploying 
 
 ## iOS 
 
 - incrementing the build-number is enough to allow a new upload
 
-
+I'm trying altool, see: 
+- [ios - How to upload to App Store from command line with Xcode 11? - Stack Overflow](https://stackoverflow.com/questions/56436345/how-to-upload-to-app-store-from-command-line-with-xcode-11)
 
 # Distributing
 
