@@ -30,7 +30,9 @@ Complete Test Information: [App Store Connect > Test Information](https://appsto
 
 [deliver](https://docs.fastlane.tools/actions/deliver) is an alias for the `upload_to_app_store` action.
 
-See also: 
+### Deploy to App Store Connect 
+
+- [Using Apple’s iTMS Transporter API to upload builds to TestFlight](https://medium.com/ynap-tech/using-apples-itms-transporter-api-to-upload-builds-to-testflight-60dba18b07bc)
 - [upload_to_testflight - fastlane docs](https://docs.fastlane.tools/actions/upload_to_testflight/)
 - [deliver > firewall-issues](https://docs.fastlane.tools/actions/deliver/#firewall-issues)
 
