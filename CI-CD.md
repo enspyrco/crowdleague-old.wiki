@@ -31,6 +31,13 @@ Committing to master
 I'm trying altool, see: 
 - [ios - How to upload to App Store from command line with Xcode 11? - Stack Overflow](https://stackoverflow.com/questions/56436345/how-to-upload-to-app-store-from-command-line-with-xcode-11)
 
+```sh
+- name: Deploy iOS app to App Store Connect
+      env:
+          FASTLANE_PASSWORD: ${{ secrets.FASTLANE_PASSWORD }}
+      run: xcrun altool --upload-app --file "./ios/Runner.ipa" --username "cicd@crowdleague.app" --password "$FASTLANE_PASSWORD" --verbose
+```
+
 # Distributing
 
 ## iOS 
