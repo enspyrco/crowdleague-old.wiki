@@ -115,18 +115,35 @@ For now, I am just starting the simulator before running `screenshots`, but we m
 
 ### Android Emulator 
 
-
 Maybe try to build Android on Mac, there seems to be an Android Emulator on macOS (under Android Utils): 
 [virtual-environments/macos-10.15](https://github.com/actions/virtual-environments/blob/master/images/macos/macos-10.15-Readme.md) 
-
-
-There is an [Android Emulator Runner | Action](https://github.com/marketplace/actions/android-emulator-runner) but it recommends being run on Mac and threw errors when I tried it on Ubuntu 
+- this didn't work for me, screenshots reported no emulators available 
+- trying [Android Emulator Runner | Action](https://github.com/marketplace/actions/android-emulator-runner) 
+  - it recommends being run on Mac and threw errors when I tried it on Ubuntu:
+```sh
+Creating AVD with custom profile Pixel 3a
+avdmanager create avd --force -n test --abi default/x86 --package system-images;android-29;default;x86 --device Pixel 3a
+Loading local repository...                                                     
+[=========                              ] 25% Loading local repository...       
+[=========                              ] 25% Fetch remote repository...        
+[=======================================] 100% Fetch remote repository...       
+Error: No device found matching --device Pixel 3a.
+```
 
 ### Runing screenshots on iOS 
 
+When we install screenshots and then try and run it we get: 
 ```sh
 Warning: Pub installs executables into $HOME/hostedtoolcache/flutter/1.18.0-dev.5.0-dev/x64/.pub-cache/bin, which is not on your path.
 You can fix that by adding this to your shells config file (.bashrc, .bash_profile, etc.):
   export PATH="$PATH":"$HOME/hostedtoolcache/flutter/1.18.0-dev.5.0-dev/x64/.pub-cache/bin"
 ```
 
+from [pub global | Dart > running-a-script-from-your-path](https://dart.dev/tools/pub/cmd/pub-global#running-a-script-from-your-path)
+- the executbale should be at `$HOME/.pub-cache/bin` 
+
+The pub we are using is part of the flutter tool. We could: 
+- get the current flutter version and create the path as described in the error above
+- install dart and use dart's pub
+- use `pub global run` 
+  - [pub global | Dart > running-a-script-using-pub-global-run](https://dart.dev/tools/pub/cmd/pub-global#running-a-script-using-pub-global-run)
