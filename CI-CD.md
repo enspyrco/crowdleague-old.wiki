@@ -1,6 +1,10 @@
+# Github Actions
+
+
+
 # Building 
 
-Fastlane deploy, and maybe build too, has had issues. I've considered ditching it (for now I'll continue with the build I think but collecting information here): 
+## iOS 
 
 [Technical Note TN2339: Building from the Command Line with Xcode FAQ](https://developer.apple.com/library/archive/technotes/tn2339/_index.html)
 
