@@ -1,0 +1,93 @@
+# Choosing Location 
+
+## Introduction 
+
+Google Cloud's services and resources can be [zonal](https://cloud.google.com/docs/geography-and-regions#zonal_resources), [regional](https://cloud.google.com/docs/geography-and-regions#regional_resources), or [managed by Google across multiple regions](https://cloud.google.com/docs/geography-and-regions#multiregional_resources). For more information about what these options mean for your data, see [geographic management of data](https://cloud.google.com/docs/geography-and-regions#geographic_management_of_data). [1]
+
+## Questions (and partial answers) 
+- What are the options? 
+  - Multi-region (US) | Sydney / Tokyo | Tokyo | Multiple Firebase projects (yes, [an app can use more than one Firebase project](https://firebase.google.com/docs/projects/multiprojects#use_multiple_projects_in_your_application))
+- What are the advantages / disadvantages of each? 
+  - Multi-region (US) 👍
+    - Reliability 
+    - Complexity 
+    - Functions Networking cost 
+    - Functions latency 
+  - Multi-region (US) 👎
+    - Firestore cost 
+    - Firestore write latency 
+  - Sydney / Tokyo 👍
+    - Firestore cost 
+    - Firestore write latency 
+  - Sydney / Tokyo 👎
+    - Reliability 
+    - Functions Networking cost 
+    - Functions latency 
+  - Tokyo 👍
+    - Functions Networking cost 
+    - Functions latency 
+  - Tokyo 👎
+    - Reliability 
+    - Firestore cost 
+    - Firestore write latency 
+  - Multiple Firebase projects 👍
+    - Functions Networking cost 
+    - Functions latency 
+    - Firestore cost 
+    - Firestore write latency 
+  - Multiple Firebase projects 👎
+    - Complexity 
+
+## Cost 
+
+[Firebase Pricing](https://firebase.google.com/pricing) (note: seems to only show multi-region prices)
+
+### Firestore 
+
+Multi-region is almost twice as expensive: [US multi region](https://firebase.google.com/docs/firestore/pricing#us) / [Sydney](https://firebase.google.com/docs/firestore/pricing#sydney)
+
+From [Cloud Firestore locations  |  Firebase](https://firebase.google.com/docs/firestore/locations)
+- "Select a multi-region location to maximize the availability and durability of your database"
+- "Select a regional location for lower costs, for lower write latency"
+
+### Storage 
+
+The storage cost is similar.
+
+[Cloud Storage  |  Firebase](https://firebase.google.com/docs/storage)
+
+#### Multi-region 
+
+| [Standard Storage](https://cloud.google.com/storage/docs/storage-classes#standard) \ (per GB per Month) | [Nearline Storage](https://cloud.google.com/storage/docs/storage-classes#nearline) \ (per GB per Month) | [Coldline Storage](https://cloud.google.com/storage/docs/storage-classes#coldline) \ (per GB per Month) | [Archive Storage](https://cloud.google.com/storage/docs/storage-classes#archive) \ (per GB per Month) |
+| --- | --- | --- | --- |
+| $0.026 | $0.010 | $0.007 | $0.004 |
+
+#### Sydney 
+
+| [Standard Storage](https://cloud.google.com/storage/docs/storage-classes#standard) \ (per GB per Month) | [Nearline Storage](https://cloud.google.com/storage/docs/storage-classes#nearline) \ (per GB per Month) | [Coldline Storage](https://cloud.google.com/storage/docs/storage-classes#coldline) \ (per GB per Month) | [Archive Storage](https://cloud.google.com/storage/docs/storage-classes#archive) \ (per GB per Month) |
+| --- | --- | --- | --- |
+| $0.023 | $0.016 | $0.006 | $0.0025 |
+
+### Functions 
+
+[Pricing  |  Cloud Functions Documentation  |  Google Cloud](https://cloud.google.com/functions/pricing)
+
+## Notes 
+
+To consider: 
+- The Sydney region supports Storage & Firestore but not Functions [2] 
+- The Melbourne region is coming soon! [2]
+- Functions region can be changed [3] 
+- the closest location to `australia-southeast1 (Sydney)` that supports Functions is `asia-northeast1` (Tokyo) [3] 
+- Having Functions and Storage/Firestore in different locations can increase latency and cost [3]
+- Functions connected to Firebase Hosting must be located in `us-central1` [3]
+- Setting of the Firestore location cannot be changed later. Also, this location setting will be the location for your default Cloud Storage bucket 
+- It seems it may be possible to effectively change locations though, as we can migrate users to a new project [4] and presumably copy the data in the firestore, etc. [5] and then update the app with the new firebase credentials 
+- It seems quite difficult to figure out what the difference in latency and cost might be [6] 
+
+1. [Geography and regions  |  Documentation  |  Google Cloud](https://cloud.google.com/docs/geography-and-regions)
+2. [Global Locations - Regions & Zones  |  Google Cloud](https://cloud.google.com/about/locations#asia-pacific) 
+3. [Cloud Functions locations  |  Firebase](https://firebase.google.com/docs/functions/locations)
+4. [auth:import and auth:export  |  Firebase](https://firebase.google.com/docs/cli/auth#authexport) 
+5. [Can I move app from current project to another project with current data in Firebase Console of the same account - Stack Overflow](https://stackoverflow.com/questions/48547485/can-i-move-app-from-current-project-to-another-project-with-current-data-in-fire/51245277#51245277)
+6. [Pricing  |  Cloud Functions Documentation  |  Google Cloud](https://cloud.google.com/functions/pricing#networking) 
