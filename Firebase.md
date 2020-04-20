@@ -1,4 +1,29 @@
-# Choosing Location 
+## Functions 
+
+We [Use TypeScript for Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/typescript) 
+
+### Testing 
+We can [Run functions locally  |  Firebase](https://firebase.google.com/docs/functions/local-emulator) and [Test functions interactively  |  Firebase](https://firebase.google.com/docs/functions/local-shell#invoke_storage_auth_and_crashlytics_functions). There is also [Unit testing of Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/unit-testing).
+
+### Monitering 
+
+[Write and view logs  |  Firebase](https://firebase.google.com/docs/functions/writing-and-viewing-logs)
+[Report errors  |  Firebase](https://firebase.google.com/docs/functions/reporting-errors)
+[View monitored metrics  |  Firebase](https://firebase.google.com/docs/functions/monitored-metrics)
+
+### References
+
+Firebase docs:
+- [Manage functions deployment and runtime options  |  Firebase](https://firebase.google.com/docs/functions/manage-functions)
+- [Sync, async, and promises  |  Firebase](https://firebase.google.com/docs/functions/terminate-functions)
+- [Retry asynchronous functions  |  Firebase](https://firebase.google.com/docs/functions/retries)
+- [Environment configuration  |  Firebase](https://firebase.google.com/docs/functions/config-env)
+- [Organize multiple functions  |  Firebase](https://firebase.google.com/docs/functions/organize-functions)
+- [Handling dependencies  |  Firebase](https://firebase.google.com/docs/functions/handle-dependencies)
+- [Optimizing networking  |  Firebase](https://firebase.google.com/docs/functions/networking)
+- [Tips & tricks  |  Firebase](https://firebase.google.com/docs/functions/tips)
+
+# Choosing a Location 
 
 ## Introduction 
 
