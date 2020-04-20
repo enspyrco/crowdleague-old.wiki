@@ -26,9 +26,7 @@ The project is set to use the Development Provisioning Profile so we can easily 
 The CICD workflow uses fastlane to set the Provisioning Profile with: 
 
 [update_project_provisioning - fastlane docs](https://docs.fastlane.tools/actions/update_project_provisioning/)
-
-We might need to provide the path but we can specificy a path with
-[match - fastlane docs](https://docs.fastlane.tools/actions/match/) 
+- we specify the path to the provisioning profile (using env var set by match) and the name of the certificate
 
 References:
 - [Technical Note TN2339: Building from the Command Line with Xcode FAQ](https://developer.apple.com/library/archive/technotes/tn2339/_index.html)
