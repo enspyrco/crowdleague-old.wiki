@@ -2,19 +2,18 @@
 
 Putting up a PR on dev
 - runs unit & widget tests
-- builds android 
-- builds ios 
+- builds android & ios 
 
 Putting up a PR on master
 - same as PR on dev and...
 - runs integration tests
-- build and sign ios 
-- get screenshots 
+- sign & build ios 
+- runs integration tests and takes screenshots 
 
 Committing to master 
 - same as PR on master and...
-- bumps version number 
-- deploys to app store and play store 
+- bumps version number? 
+- deploys to app store & play store 
 
 # Building 
 
@@ -26,10 +25,11 @@ Committing to master
 
 ## iOS 
 
-- incrementing the build-number is enough to allow a new upload
+We use [pilot - fastlane docs](https://docs.fastlane.tools/actions/pilot/)
 
-I'm trying altool, see: 
-- [ios - How to upload to App Store from command line with Xcode 11? - Stack Overflow](https://stackoverflow.com/questions/56436345/how-to-upload-to-app-store-from-command-line-with-xcode-11)
+### Alternatives
+
+As an alteranative to pilot, I've successfully used altool, with: 
 
 ```sh
 - name: Deploy iOS app to App Store Connect
@@ -37,6 +37,10 @@ I'm trying altool, see:
           FASTLANE_PASSWORD: ${{ secrets.FASTLANE_PASSWORD }}
       run: xcrun altool --upload-app --file "./ios/Runner.ipa" --username "cicd@crowdleague.app" --password "$FASTLANE_PASSWORD" --verbose
 ```
+
+#### References 
+
+- [ios - How to upload to App Store from command line with Xcode 11? - Stack Overflow](https://stackoverflow.com/questions/56436345/how-to-upload-to-app-store-from-command-line-with-xcode-11)
 
 # Distributing
 
