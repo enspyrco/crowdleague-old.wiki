@@ -1,16 +1,16 @@
 # Github Actions
 
-Putting up a PR on dev
+PR on dev / pushing to dev 
 - runs unit & widget tests
 - builds android & ios 
 
-Putting up a PR on master
+PR on master
 - same as PR on dev and...
 - runs integration tests
-- sign & build ios 
-- runs integration tests and takes screenshots 
+- 2nd build of ios with signing
+- runs integration tests and takes screenshots
 
-Committing to master 
+Pushing to master 
 - same as PR on master and...
 - bumps version number? 
 - deploys to app store & play store 
