@@ -25,4 +25,5 @@ Each builder has an [update](https://github.com/google/built_value.dart/blob/689
 - calls the function on itself 
 
 Each builder has a [replace](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L39) method 
-- 
+- replaces the value in the builder with a new one
+
