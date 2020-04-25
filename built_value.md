@@ -6,15 +6,23 @@ Resources:
 - [Dart’s built_collection for Immutable Collections - Dart - Medium](https://medium.com/dartlang/darts-built-collection-for-immutable-collections-db662f705eff) 
 - [Dart’s built_value for Immutable Object Models - Dart - Medium](https://medium.com/dartlang/darts-built-value-for-immutable-object-models-83e2497922d4) 
 
-
 ### Enums 
 
 Example Code: 
 
 [built_value.dart/enums.dart at master · google/built_value.dart](https://github.com/google/built_value.dart/blob/master/example/lib/enums.dart) 
 
+### Updating a built_value object 
 
+- how can we update an object from an action with some null fields? 
 
+Each object has a [rebuild](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L19) method 
+- the result is the same as this instance but with [updates] applied.
+- takes a function that takes a builder
 
+Each builder has an [update](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L44) method 
+- takes a function (that takes a builder) 
+- calls the function on itself 
 
-
+Each builder has a [replace](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L39) method 
+- 
