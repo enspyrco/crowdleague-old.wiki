@@ -12,6 +12,12 @@ Example Code:
 
 [built_value.dart/enums.dart at master · google/built_value.dart](https://github.com/google/built_value.dart/blob/master/example/lib/enums.dart) 
 
+Enums currently don't support indexing, see:
+
+[EnumClass should use List instead of Set. · Issue #693 · google/built_value.dart](https://github.com/google/built_value.dart/issues/693)
+
+I have been adding a map and a getter myself, the main weakness of this approach is having to also add to the map any new enum item. 
+
 ### Updating a built_value object 
 
 - how can we update an object from an action with some null fields? 
