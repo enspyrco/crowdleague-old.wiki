@@ -1,12 +1,17 @@
 
-Resources:
+## Resources:
 
 - [Dart’s built_value for Serialization - Dart - Medium](https://medium.com/dartlang/darts-built-value-for-serialization-f5db9d0f4159) 
 - [Building a Chat App in Dart - Dart - Medium](https://medium.com/dartlang/building-a-chat-app-in-dart-815fcd0e5a31) 
 - [Dart’s built_collection for Immutable Collections - Dart - Medium](https://medium.com/dartlang/darts-built-collection-for-immutable-collections-db662f705eff) 
 - [Dart’s built_value for Immutable Object Models - Dart - Medium](https://medium.com/dartlang/darts-built-value-for-immutable-object-models-83e2497922d4) 
 
-### Enums 
+## Serialisation 
+
+- why do we have to add all classes to serializers.dart? 
+
+
+## Enums 
 
 Example Code: 
 
@@ -18,7 +23,7 @@ Enums currently don't support indexing, see:
 
 I have been adding a map and a getter myself, the main weakness of this approach is having to also add to the map any new enum item. 
 
-### Updating a built_value object 
+## Updating a built_value object 
 
 - how can we update an object from an action with some null fields? 
 
