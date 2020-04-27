@@ -27,13 +27,17 @@ I have been adding a map and a getter myself, the main weakness of this approach
 
 - how can we update an object from an action with some null fields? 
 
-Each object has a [rebuild](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L19) method 
-- the result is the same as this instance but with [updates] applied.
-- takes a function that takes a builder
+Each built_value object has a [rebuild](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L19) method 
+- takes a function `updates` (that takes a builder) and:
+  - calls `toBuilder()` to get the builder equivalent of `this`
+  - calls `update(updates)` on the builder
+  - calls `build()` to get the built equivalent 
+- the result is the same as this instance but with [updates] applied
+
 
 Each builder has an [update](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L44) method 
-- takes a function (that takes a builder) 
-- calls the function on itself 
+- takes a function `updates` (that takes a builder) 
+- calls the function on itself: `if (updates != null) updates(this);`
 
 Each builder has a [replace](https://github.com/google/built_value.dart/blob/6894ba4dd12551dae002caaa33e84b1888d5e2e4/built_value/lib/built_value.dart#L39) method 
 - replaces the value in the builder with a new one
