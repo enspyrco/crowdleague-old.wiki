@@ -1,78 +1,63 @@
-[Database – Firebase console](https://console.firebase.google.com/u/0/project/adventures-in/database/firestore/data~2Fconversations)
+[Database – Firebase console]()
 
-## How might we structure the firestore data for chats?
+# Structuring data in the Firestore 
+## Structuring Conversations 
 
-See [Notes on Notation](#notes-on-notation) if the database notation is new to you.
+### Conversations 
 
-After reviewing [Choose a data structure  |  Firebase](https://firebase.google.com/docs/firestore/manage-data/structure-data) we tentatively come up with the following: 
-
-So we have gone down the path of using the following structure:
-
-`conversations/{conversationId}/messages/{messageId}` 
+Conversations are collections of messages: `conversations/{conversationId}/messages/{messageId}` 
 
 where each `conversation` document has members: 
-- createdBy: String 
-- createdOn: TimeStamp 
-- displayNames: List<String>
-- photoURLs: List<String>
-- uids: List<String>
+- `createdBy`: String 
+- `createdOn`: TimeStamp 
+- `displayNames`: List of Strings
+- `photoURLs`: List of Strings 
+- `uids`: List of Strings (used to restrict access to the messages collection)  
 
-and
-- the `uids` are used to restrict access to the messages collection 
+The security rules allow 
+- any signed in user can create (but not edit or delete) a conversation doc 
+- only the participants (stored in the doc as `uids`) can read it (2) 
+- see [chat_app/firestore.rules](https://github.com/nickmeinhold/crowdleague_public/blob/master/firestore.rules)
 
-The security rules allow any signed in user to create (but not edit or delete) a conversation doc and only the participants (stored in the doc as `uids`) can read it (2) 
-- see [chat_app/firestore.rules](https://github.com/adventuresin/chat_app/blob/master/firestore.rules)
+### Messages 
 
-- each `message` doc has members:
-  - authorId: String
-  - text: String
-  - timestamp: TimeStamp
+Each `message` doc has members:
+  - `authorId`: String
+  - `text`: String
+  - `timestamp`: TimeStamp
 
-- [ ] TODO: get screenshots for the steps below (could use XD): 
+## User Flows 
 
-The sequence on the client is: a user taps the '+' FAB and
-- navigates to...? 
-- ... 
-- ...to the Chat Page (which then retrieves the conversation?) 
+<img width="987" alt="Screen Shot 2020-05-03 at 4 26 41 pm" src="https://user-images.githubusercontent.com/1059276/80907479-e6625b00-8d5a-11ea-8c8c-ce212af6529d.png">
+
+- user navigates to the Conversations Page 
+- a `+` FAB navigates to a New Conversation page 
+- the user selects friends to create a conversation
+- the user hits the `tick` FAB 
+- user is auto-navigated to the Conversation page 
+- entering text adds to the conversation 
 
 ## Firebase Cloud Function 
 
-See [functions/index.js](https://github.com/adventuresin/chat_app/blob/master/functions/index.js)
+See [functions/src/index.ts](https://github.com/nickmeinhold/crowdleague_public/blob/master/functions/src/index.ts)
 
-When a conversation doc is created, a cloud function triggers and adds a conversation-item doc to the user's collection, ie: 'users/{userId}/conversation-items'
+When a conversation doc is created, a cloud function triggers and adds a `conversation-item` doc to the user's collection, ie: `users/{userId}/conversation-items`
 
-A conversation-item doc has the data needed to display info about the conversation in a user's conversations page (eg. display names and photo urls) and the conversation id in order to retrieve the actual conversation as required. The members are: 
-- conversationId: String 
-- displayNames: List of Strings 
-- photoURLs: List of Strings 
-- uids: List of Strings 
+A `conversation-item` doc has the data needed to display the UI of a conversation item in the user's conversations page (ie. display names and photo urls). 
 
-# Other Options (not necessarily good ones) 
-## choose a different structure 
-- just a top level messages collection that contains all messages 
-  - not as bad as it might initially seem due to the firestore property that query time depends on the number of docs returned not the collection size 
-  - there are other issues though like needing to deal with composite indexes and more complex security rules 
+The members are: 
+- `conversationId`: String (used to retrieve the actual conversation as required)
+- `displayNames`: List of Strings 
+- `photoURLs`: List of Strings 
+- `uids`: List of Strings 
 
-# Everything below here has been copied from an old issue and needs to be updated and cleaned up 
+## References 
 
-## Still working on 
-- we currently loop through all users to get your own user data (so we have the conversationsMap) 
-  - this was a quick workaround so we didn't have to worry about the logic of retrieving your own user data and dealing with the potential of that data not existing yet (like when you first sign in) 
-  - I think this makes sense as a separate issue 
-- removing the assumption of conversations only having 2 participants 
-  - change participants to a list - use 'in' (1) 
-  - change conversationsMap to a conversations list (I will make a separate issue as this makes the current setup where the ConversationsPage lists users rather than conversations difficult) 
-  - or (better I think) change to a subcollection of conversation-items where each document contains the conversationId and all the things needed to show a Conversation Tile in the Conversations Page 
-- solve orphans issue 
-  - update local data with conversationId 
-    - use some state management to update state from the Chat Page? 
-    - change the logic to create the conversation doc in the Conversations Page if doesn't exist and set the local data before navigating? 
-  - add a check to the cloud function to avoid orphaning a doc 
-    - the other user in the conversation could create a new conversation doc, orphaning the old one (seems unlikely and not disastrous, we can always run a cron job or something to detect and remove orphans, also we may well change to a list of conversations rather than a map which won't overwrite map entries) 
-    - avoid creating new conversation docs in the cloud function by doing a query for any existing docs with the same participants 
-  - consider making the conversationId a hash of the participant userIds (doc ids can be [up to 1500 bytes](https://firebase.google.com/docs/firestore/quotas#limits))
+1. [The Firebase Blog: Better Arrays in Cloud Firestore!](https://firebase.googleblog.com/2018/08/better-arrays-in-cloud-firestore.html)
+2. [Data validation > Use existing data in Firebase Security Rules | Firebase](https://firebase.google.com/docs/rules/data-validation#use_existing_data_in) 
+3. [Choose a data structure  |  Firebase](https://firebase.google.com/docs/firestore/manage-data/structure-data)
 
-## Notes on notation  
+### Notes on notation  
 
 As an example, we currently we have a collection called `users` and each user has a document in that collection that stores their displayName, email, etc. 
 
@@ -80,12 +65,7 @@ The name of the document is their Firebase User Id.
 
 The notation we are using comes from the Firebase documentation, where referring to a user's document is done with: `/users/{userId}`.  
 
-## Constraints & Limitations 
+### Constraints & Limitations 
 
 Some limitations of the Firestore are: 
 - collections can only contain documents, no raw values and no other collections 
-
-## References 
-
-1. [The Firebase Blog: Better Arrays in Cloud Firestore!](https://firebase.googleblog.com/2018/08/better-arrays-in-cloud-firestore.html)
-2. [Data validation > Use existing data in Firebase Security Rules | Firebase](https://firebase.google.com/docs/rules/data-validation#use_existing_data_in) 
