@@ -24,6 +24,10 @@ Enums currently don't support indexing, see:
 
 I have been adding a map and a getter myself, the main weakness of this approach is having to also add to the map any new enum item. 
 
+## Collections 
+
+[google/built_collection.dart: Immutable Dart collections via the builder pattern.](https://github.com/google/built_collection.dart)
+
 ## Updating a built_value object 
 
 - how can we update an object from an action with some null fields? 
