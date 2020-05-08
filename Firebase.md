@@ -2,6 +2,10 @@
 
 We [Use TypeScript for Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/typescript) 
 
+### Error Reporting 
+
+[Report errors  |  Firebase](https://firebase.google.com/docs/functions/reporting-errors)
+
 ### Testing 
 We can [Run functions locally  |  Firebase](https://firebase.google.com/docs/functions/local-emulator) and [Test functions interactively  |  Firebase](https://firebase.google.com/docs/functions/local-shell#invoke_storage_auth_and_crashlytics_functions). There is also [Unit testing of Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/unit-testing).
 
