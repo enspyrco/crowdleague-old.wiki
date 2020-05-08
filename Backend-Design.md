@@ -14,10 +14,9 @@ where each `conversation` document has members:
 - `photoURLs`: List of Strings 
 - `uids`: List of Strings (used to restrict access to the messages collection)  
 
-The security rules allow 
+[firestore.rules](https://github.com/nickmeinhold/crowdleague_public/blob/master/firestore.rules)
 - any signed in user can create (but not edit or delete) a conversation doc 
 - only the participants (stored in the doc as `uids`) can read it (2) 
-- see [chat_app/firestore.rules](https://github.com/nickmeinhold/crowdleague_public/blob/master/firestore.rules)
 
 ### Messages 
 
@@ -25,6 +24,10 @@ Each `message` doc has members:
   - `authorId`: String
   - `text`: String
   - `timestamp`: TimeStamp
+
+[firestore.rules](https://github.com/nickmeinhold/crowdleague_public/blob/master/firestore.rules)
+- participants can `create` and `read` 
+- no-one can `update` or `delete`
 
 ## User Flows 
 
