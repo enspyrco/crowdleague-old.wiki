@@ -11,6 +11,11 @@ The most useful values to give are, in order (according to the [docs](https://ap
 - The primary color palette (the [primarySwatch]), chosen from one of the swatches defined by the material design spec. This should be one of the maps from the [Colors] class that do not have "accent" in their name.
 - The [accentColor], sometimes called the secondary color, and, if the accent color is specified, its brightness ([accentColorBrightness]), so that the right contrasting text color will be used over the accent color.
 
+Relevant Classes 
+- [Color class - dart:ui library - Dart API](https://api.flutter.dev/flutter/dart-ui/Color-class.html)
+- [Colors class - material library - Dart API](https://api.flutter.dev/flutter/material/Colors-class.html)
+- [ColorSwatch class - painting library - Dart API](https://api.flutter.dev/flutter/painting/ColorSwatch-class.html)
+
 Docs
 - [Use themes to share colors and font styles - Flutter](https://flutter.dev/docs/cookbook/design/themes)
 
