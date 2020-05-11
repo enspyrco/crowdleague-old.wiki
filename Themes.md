@@ -6,7 +6,7 @@ A ThemeData object
 The ThemeData class 
 - Will provide the current theme, use [Theme.of](https://api.flutter.dev/flutter/material/Theme/of.html).
 
-The most useful values to give are, in order (according to the [docs](https://api.flutter.dev/flutter/material/ThemeData-class.html):
+The most useful values to give are, in order (according to the [docs](https://api.flutter.dev/flutter/material/ThemeData-class.html)):
 - The desired theme [brightness].
 - The primary color palette (the [primarySwatch]), chosen from one of the swatches defined by the material design spec. This should be one of the maps from the [Colors] class that do not have "accent" in their name.
 - The [accentColor], sometimes called the secondary color, and, if the accent color is specified, its brightness ([accentColorBrightness]), so that the right contrasting text color will be used over the accent color.
