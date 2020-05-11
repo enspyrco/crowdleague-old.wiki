@@ -11,10 +11,6 @@ The most useful values to give are, in order (according to the [docs](https://ap
 - The primary color palette (the [primarySwatch]), chosen from one of the swatches defined by the material design spec. This should be one of the maps from the [Colors] class that do not have "accent" in their name.
 - The [accentColor], sometimes called the secondary color, and, if the accent color is specified, its brightness ([accentColorBrightness]), so that the right contrasting text color will be used over the accent color.
 
-Most of these parameters map to the [ThemeData] field with the same name, all of which are described in more detail on the fields themselves. The exceptions are:
-- [primarySwatch] - used to configure default values for several fields, including: [primaryColor], [primaryColorBrightness], [primaryColorLight], [primaryColorDark], [toggleableActiveColor], [accentColor], [colorScheme], [secondaryHeaderColor], [textSelectionColor], [backgroundColor], and [buttonColor].
-- [fontFamily] - sets the default fontFamily for any [TextStyle.fontFamily] that isn't set directly in the [textTheme], [primaryTextTheme], or [accentTextTheme].
-
 Docs
 - [Use themes to share colors and font styles - Flutter](https://flutter.dev/docs/cookbook/design/themes)
 
