@@ -17,6 +17,9 @@ Relevant Classes
 - [ColorSwatch class - painting library - Dart API](https://api.flutter.dev/flutter/painting/ColorSwatch-class.html)
 [ColorScheme class - material library - Dart API](https://api.flutter.dev/flutter/material/ColorScheme-class.html)
 
+References 
+- [Theme System Updates (PUBLICLY SHARED) - Google Docs](https://docs.google.com/document/d/1kzIOQN4QYfVsc5lMZgy_A-FWGXBAJBMySGqZqsJytcE/edit#heading=h.pub7jnop54q0)
+
 Docs
 - [Use themes to share colors and font styles - Flutter](https://flutter.dev/docs/cookbook/design/themes)
 
