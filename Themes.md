@@ -17,10 +17,32 @@ Relevant Classes
 - [ColorSwatch class - painting library - Dart API](https://api.flutter.dev/flutter/painting/ColorSwatch-class.html)
 [ColorScheme class - material library - Dart API](https://api.flutter.dev/flutter/material/ColorScheme-class.html)
 
-References 
+### References 
 - [Theme System Updates (PUBLICLY SHARED) - Google Docs](https://docs.google.com/document/d/1kzIOQN4QYfVsc5lMZgy_A-FWGXBAJBMySGqZqsJytcE/edit#heading=h.pub7jnop54q0)
+- [Building beautiful, flexible user interfaces with Flutter, Material Theming, and official Material Components (MDC)](https://medium.com/flutter/building-beautiful-flexible-user-interfaces-with-flutter-material-theming-and-official-material-13ae9279ef19)
 
-Docs
+#### Material Design 
+- [Develop for Flutter - Material Design](https://material.io/develop/flutter/)
+  - FEBRUARY 20, 2020: Transition patterns
+  - [Code and documentation for implementing the most common Material transitions](https://pub.dev/packages/animations)
+  - DECEMBER 11, 2019: Flutter - Google Fonts package
+  - [An easy way to use hundreds of free, open-source fonts in your Flutter apps](https://pub.dev/packages/google_fonts)
+  - DECEMBER 11, 2019: Flutter - Example apps
+  - [Open-source code and documentation for four fully built sample applications](https://flutter.github.io/samples/#)
+
+#### Flutter 
+- [Code beautiful UI with Flutter and Material Design (Google I/O '18) - YouTube](https://www.youtube.com/watch?time_continue=8&v=hA0hrpR-o8U&feature=emb_title)
+- Codelabs 
+  - MDC 101 Flutter: Material Components Basics
+  - Learn the basics of using Material Components by building a simple app with core components.
+  - MDC 102 Flutter: Material Structure and Layout
+  - Learn how to use Material for structure and layout in Flutter, adding navigation, structure, and data.
+  - MDC 103 Flutter: Material Theming with Color, Shape, Elevation, and Type
+  - Use Material Components for Flutter to differentiate your product, and express your brand through design.
+  - MDC 104 Flutter: Material Advanced Components
+  - Improve your design and learn to use our advanced component backdrop menu.
+
+### Docs
 - [Use themes to share colors and font styles - Flutter](https://flutter.dev/docs/cookbook/design/themes)
 
 In order to store a theme in AppState, we defined a ThemeSet 
