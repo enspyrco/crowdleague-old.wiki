@@ -15,7 +15,7 @@ Relevant Classes
 - [Color class - dart:ui library - Dart API](https://api.flutter.dev/flutter/dart-ui/Color-class.html)
 - [Colors class - material library - Dart API](https://api.flutter.dev/flutter/material/Colors-class.html)
 - [ColorSwatch class - painting library - Dart API](https://api.flutter.dev/flutter/painting/ColorSwatch-class.html)
-[ColorScheme class - material library - Dart API](https://api.flutter.dev/flutter/material/ColorScheme-class.html)
+- [ColorScheme class - material library - Dart API](https://api.flutter.dev/flutter/material/ColorScheme-class.html)
 
 ### References 
 - [Theme System Updates (PUBLICLY SHARED) - Google Docs](https://docs.google.com/document/d/1kzIOQN4QYfVsc5lMZgy_A-FWGXBAJBMySGqZqsJytcE/edit#heading=h.pub7jnop54q0)
