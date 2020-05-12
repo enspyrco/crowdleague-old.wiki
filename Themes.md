@@ -29,6 +29,9 @@ Relevant Classes
   - [An easy way to use hundreds of free, open-source fonts in your Flutter apps](https://pub.dev/packages/google_fonts)
   - DECEMBER 11, 2019: Flutter - Example apps
   - [Open-source code and documentation for four fully built sample applications](https://flutter.github.io/samples/#)
+- [Implementing your theme - Material Design](https://material.io/design/material-theming/implementing-your-theme.html#color)
+- [The color system - Material Design](https://material.io/design/color/the-color-system.html#color-theme-creation)
+
 
 #### Flutter 
 - [Code beautiful UI with Flutter and Material Design (Google I/O '18) - YouTube](https://www.youtube.com/watch?time_continue=8&v=hA0hrpR-o8U&feature=emb_title)
