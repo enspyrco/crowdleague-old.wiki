@@ -44,15 +44,7 @@ Each `message` doc has members:
 
 See [functions/src/index.ts](https://github.com/nickmeinhold/crowdleague_public/blob/master/functions/src/index.ts)
 
-When a conversation doc is created, a cloud function triggers and adds a `conversation-item` doc to the user's collection, ie: `users/{userId}/conversation-items`
 
-A `conversation-item` doc has the data needed to display the UI of a conversation item in the user's conversations page (ie. display names and photo urls). 
-
-The members are: 
-- `conversationId`: String (used to retrieve the actual conversation as required)
-- `displayNames`: List of Strings 
-- `photoURLs`: List of Strings 
-- `uids`: List of Strings 
 
 ## References 
 

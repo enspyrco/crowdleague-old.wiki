@@ -9,8 +9,15 @@
 
 ## Serialisation 
 
+[Using StandardJsonPlugin with built_value for Flutter | Efthymis](https://efthymis.com/using-standardjsonplugin-with-built_value-for-flutter/)
+- fixing '_InternalLinkedHashMap<String, dynamic>' is not a subtype of type 'Iterable<dynamic>' in type cast
+
+### Questions 
 - why do we have to add all classes to serializers.dart? 
 
+### Resources 
+
+- [Creating Custom built_value Serializers with BuiltValueSerializer](https://medium.com/flutter-community/creating-custom-built-value-serializers-with-builtvalueserializer-46a52c75d4c5)
 
 ## Enums 
 
