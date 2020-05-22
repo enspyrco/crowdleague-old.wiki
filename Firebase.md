@@ -1,6 +1,23 @@
+## Storage 
+
+[Extend Cloud Storage with Cloud Functions  |  Firebase](https://firebase.google.com/docs/storage/extend-with-functions) 
+
+[Key terms > Buckets  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/key-terms#buckets) 
+
 ## Functions 
 
 We [Use TypeScript for Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/typescript) 
+
+### Known Limitations 
+
+In `storage/on_profile_pic.ts` we import { Bucket } from 'firebase-admin/node_modules/@google-cloud/storage'. 
+- before trying to build this location may not exist 
+- just run a build, there will be an error the first time but subsequent builds will be OK 
+- if we instead install and import from '@google-cloud/storage' there are errors that Bucket and another type are declared twice
+
+### Using Typescript 
+
+[Can I write my Cloud Functions in separate files? ·](https://javebratt.com/functions-multiple-files/)
 
 ### Error Reporting 
 
