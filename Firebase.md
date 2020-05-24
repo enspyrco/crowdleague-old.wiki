@@ -1,10 +1,17 @@
-## Storage 
+# Storage 
 
 [Extend Cloud Storage with Cloud Functions  |  Firebase](https://firebase.google.com/docs/storage/extend-with-functions) 
 
+### Buckets 
+
 [Key terms > Buckets  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/key-terms#buckets) 
 
-## Functions 
+### Access 
+
+[Overview of access control  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/access-control) 
+
+
+# Functions 
 
 We [Use TypeScript for Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/typescript) 
 
