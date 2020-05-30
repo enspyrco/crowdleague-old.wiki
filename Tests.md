@@ -11,8 +11,8 @@ Example code:
 
 ### test libraries 
 
-[Mocha - the fun, simple, flexible JavaScript test framework](https://mochajs.org/#command-line-usage) 
-[Chai](https://www.chaijs.com/) 
+- [Mocha - the fun, simple, flexible JavaScript test framework](https://mochajs.org/#command-line-usage) 
+- [Chai](https://www.chaijs.com/) 
 
 ### using typescript for tests 
 
