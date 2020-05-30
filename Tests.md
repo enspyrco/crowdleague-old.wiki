@@ -7,7 +7,7 @@
 
 Example code: 
 - [Jest testing firebase functions with emulator-suite](https://medium.com/@timo.santi/jest-testing-firebase-functions-with-emulator-suite-409907f31f39)
-- [How to setup a firebase firestore and cloud function test suit with firebase Emulator for JS development - Stack Overflow](https://stackoverflow.com/questions/56236348/how-to-setup-a-firebase-firestore-and-cloud-function-test-suit-with-firebase-emu)
+- [How to setup a firebase firestore and cloud function test suit with firebase Emulator for JS development - Stack Overflow](https://stackoverflow.com/questions/56236348/how-to-setup-a-firebase-firestore-and-cloud-function-test-suit-with-firebase-emu) 
 
 ### test libraries 
 
