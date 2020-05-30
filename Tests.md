@@ -1,20 +1,60 @@
+# Prototyping with Firebase Emulators 
+
+There is no emulator for `Auth`, `Storage`
+
+The app will still continue to communicate with production Firebase services when emulators are not available or configured.
+
+[Firebase Guides](https://firebase.google.com/docs/guides) > Prototype and test with Emulator Suite 
+- [Introduction to Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite) 
+- [Connect your app and start prototyping  |  Firebase](https://firebase.google.com/docs/emulator-suite/connect_and_prototype?database=Firestore) 
+- [Install, configure and integrate Local Emulator Suite  |  Firebase](https://firebase.google.com/docs/emulator-suite/install_and_configure) 
 
 
-## Cloud Functions 
 
-[Introduction to Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite)
+# Testing Firestore Security Rules 
 
-Example code: 
-- [Jest testing firebase functions with emulator-suite](https://medium.com/@timo.santi/jest-testing-firebase-functions-with-emulator-suite-409907f31f39)
-- [How to setup a firebase firestore and cloud function test suit with firebase Emulator for JS development - Stack Overflow](https://stackoverflow.com/questions/56236348/how-to-setup-a-firebase-firestore-and-cloud-function-test-suit-with-firebase-emu) 
-- [Prototype Locally With Flutter and Firebase - Better Programming - Medium](https://medium.com/better-programming/prototype-locally-with-flutter-and-firebase-db8907222bea)
+[Firebase Guides](https://firebase.google.com/docs/guides) > Security Rules > Test Security Rules
+- [Set up the Firebase Emulators](https://firebase.google.com/docs/rules/emulator-setup) 
+- [Build unit tests  |  Firebase](https://firebase.google.com/docs/rules/unit-tests) 
+- [Generate test reports  |  Firebase](https://firebase.google.com/docs/rules/emulator-reports) 
+- [Quickly validate Firebase Security Rules](https://firebase.google.com/docs/rules/simulator) 
 
-### test libraries 
+
+# Testing Cloud Functions 
+
+[Cloud Functions for Firebase](https://firebase.google.com/docs/functions) > Test functions
+- [Run functions locally  |  Firebase](https://firebase.google.com/docs/functions/local-emulator)
+- [Unit testing of Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/unit-testing) 
+- [Test functions interactively  |  Firebase](https://firebase.google.com/docs/functions/local-shell) 
+
+## With Emulators 
+
+From [Introduction to Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite): 
+> Cloud Functions emulator does not support background functions triggered by Auth or Cloud Storage for Firebase 
+
+We can, however, setup the cloud functions emulator to be able to call other Firebase APIs, see: [Setup admin credentials for emulated functions](#setup-admin-credentials-for-emulated-functions)
+
+### Firebase Docs
+
+- [Introduction to Firebase Local Emulator Suite](https://firebase.google.com/docs/emulator-suite)
+- [Run functions locally  |  Firebase](https://firebase.google.com/docs/functions/local-emulator) 
+
+### Testing Libraries 
 
 - [Mocha - the fun, simple, flexible JavaScript test framework](https://mochajs.org/#command-line-usage) 
 - [Chai](https://www.chaijs.com/) 
 
-### using typescript for tests 
+### Example code 
+
+- [quickstart-nodejs/firestore-emulator/typescript-quickstart at master · firebase/quickstart-nodejs](https://github.com/firebase/quickstart-nodejs/tree/master/firestore-emulator/typescript-quickstart) 
+- [Jest testing firebase functions with emulator-suite](https://medium.com/@timo.santi/jest-testing-firebase-functions-with-emulator-suite-409907f31f39)
+- [How to setup a firebase firestore and cloud function test suit with firebase Emulator for JS development - Stack Overflow](https://stackoverflow.com/questions/56236348/how-to-setup-a-firebase-firestore-and-cloud-function-test-suit-with-firebase-emu) 
+- [Prototype Locally With Flutter and Firebase - Better Programming - Medium](https://medium.com/better-programming/prototype-locally-with-flutter-and-firebase-db8907222bea)
+- [Offline Firebase Cloud Functions Unit Testing in TypeScript](https://medium.com/@jacksonz666/offline-firebase-cloud-functions-unit-tests-in-typescript-5d3f596fa096) 
+
+### How tos 
+
+#### Using Typescript 
 
 - [Offline Firebase Cloud Functions Unit Testing in TypeScript](https://medium.com/@jacksonz666/offline-firebase-cloud-functions-unit-tests-in-typescript-5d3f596fa096) 
   - install mocha, chai and their types with `npm install --save-dev @types/mocha @types/chai mocha chai`
@@ -23,5 +63,20 @@ Example code:
     - [Mocha - the fun, simple, flexible JavaScript test framework > command line usage](https://mochajs.org/#command-line-usage)
     - [ts-node - npm](https://www.npmjs.com/package/ts-node) 
 
+#### Setup admin credentials for emulated functions 
 
+[Run functions locally  |  Firebase > Setup Admin Credentials](https://firebase.google.com/docs/functions/local-emulator#set_up_admin_credentials_optional)
 
+Firebase APIs such as Authentication and FCM or Google APIs such as Cloud Translation or Cloud Speech, require setup steps: 
+1. Open the [Service Accounts](https://console.cloud.google.com/iam-admin/serviceaccounts) pane of the Google Cloud Console.
+2. Make sure that App Engine default service account is selected, and use the options menu at right to select Create key.
+3. When prompted, select JSON for the key type, and click Create.
+
+Set your Google default credentials to point to the downloaded key:
+
+```sh
+$ export GOOGLE_APPLICATION_CREDENTIALS="path/to/key.json"
+$ firebase emulators:start
+```
+
+This allows emulated functions to do things like call: `admin.auth().getUserByEmail(email)`
