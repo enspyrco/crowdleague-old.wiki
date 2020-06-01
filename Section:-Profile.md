@@ -1,4 +1,6 @@
-Currently we can add (#94), select (#106) and delete (#111) profile pics. 
+# Profile Pics 
+
+A leaguer can add, select and delete profile pics. 
 
 ## Add 
 When a leaguer wants to add a profile pic they:
