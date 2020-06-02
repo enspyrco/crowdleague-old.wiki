@@ -1,3 +1,10 @@
+# Things I keep having to look up 
+
+#### How do I modify an existing item in a collection?
+
+Using extension methods: 
+https://github.com/google/built_collection.dart/issues/83
+
 
 ## Resources:
 
