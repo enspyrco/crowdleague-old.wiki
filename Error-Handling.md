@@ -15,8 +15,8 @@ A Navigation Middleware fires on `AddProblem` actions and calls `NavigationServi
 A Navigation Reducer fires on `AddProblem` actions and add the problem to `appState.problems`
 
 
-## Uploading Errors 
+## Upload Failures 
 
-An error during upload will result in an `UpdateUploadTask` with type: UploadTaskUpdateType.failure 
+An upload failure will result in an `UpdateUploadTask` with type: UploadTaskUpdateType.failure 
 
 Middleware checks each `UpdateUploadTask` and when failure is found a `Problem` is created and dispatched in an `AddProblem` action. 
