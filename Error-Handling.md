@@ -9,11 +9,24 @@ Can we wrap the whole app in something that catches errors and adds a problem to
 
 ## Displaying Problems 
 
-A Navigation Middleware fires on `AddProblem` actions and calls `NavigationService.display(problem)`, which returns a Future<ReduxAction> 
-- usually this will complete to a `RemoveProblem` action but can be something else, such as an `AcknowledgeProcessingFailure` action (which middleware fires on and sets the ProcessingFailure status to 'seen') 
+### Actions 
 
-A Navigation Reducer fires on `AddProblem` actions and add the problem to `appState.problems`
+`AddProblem`
+- `_displayAddedProblem` middleware dispatches `DisplayProblem`
+- `_` reducer adds the problem to `appState.problems`
 
+`DisplayProblem`
+- `_displayProblem` middleware calls `NavigationService.display(problem)`
+  - awaits the returned `Future<ReduxAction>` and dispatches the result
+
+`RemoveProblem`
+- `_removeProblem` middleware checks if there are any more problems in the list and if so, dispatches an action to display
+
+### Actions dispatched after problem displayed 
+
+- usually this will complete to a `RemoveProblem` action 
+- other possibilities are `AcknowledgeProcessingFailure` action 
+  - middleware sets the ProcessingFailure status to 'seen'
 
 ## Upload Failures 
 
