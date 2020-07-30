@@ -44,3 +44,9 @@ Disadvantages
 - if the db updates the profile pics list for some other reason, it wipes out the delete state 
 
 #### Option 3 - keep a "deleting" member in each profile pic object (local and db) 
+
+## Future Features 
+
+1. Add ability to crop photo 
+   1. https://www.youtube.com/watch?v=HCmAwk2fnZc 
+
