@@ -1,2 +1,23 @@
-For inspiration, see [Code Of Conduct (WIP) · Adventures-In/Adventures-In Wiki](https://github.com/Adventures-In/Adventures-In/wiki/Code-Of-Conduct-(WIP))
+TODO: copy relevant items from [Code Of Conduct (WIP) · Adventures-In/Adventures-In Wiki](https://github.com/Adventures-In/Adventures-In/wiki/Code-Of-Conduct-(WIP))
 
+ALWAYS close loops 
+- when something lands in your space (eg. someone asks a question or suggests an action) try to identify any open loops and close them: 
+  - acknowledge receipt ASAP 
+  - create a task/issue to track (and link back to the original interaction if possible) 
+
+TRY to remove all references for GC 
+- same idea as "ALWAYS close loops" but different analogy 
+- acknowledge receipt so the person can release the reference they are holding about the communication 
+- create issues/tasks so there is a single external reference rather than several mental references 
+
+ALWAYS reply straight away 
+- the loss of focus is probably worth it 
+- if you don't want to lose focus, turn off notifications 
+
+TRY to be a Clean Team Member 
+- clean as in clean code but relating to working in a team 
+- things that land in your space get taken care of so others can avoid needing to keep track 
+- communicate clearly and constructively any mental 'stuff' that is taking up head space 
+- help other team members by quickly and effectively responding to their mental stuff so we clean it up together 
+
+PREFER using Asana over email 
