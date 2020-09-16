@@ -5,7 +5,7 @@ ALWAYS close loops
   - acknowledge receipt ASAP 
   - create a task/issue to track (and link back to the original interaction if possible) 
 
-TRY to remove all references for GC 
+TRY to remove all mental references for GC 
 - same idea as "ALWAYS close loops" but different analogy 
 - acknowledge receipt so the person can release the reference they are holding about the communication 
 - create issues/tasks so there is a single external reference rather than several mental references 
