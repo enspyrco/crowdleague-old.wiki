@@ -1,9 +1,21 @@
-
+# Contributing 
+## PRs
+### DON'T hide changes in a sea of green
+#### Refactoring that includes file renames will hide your changes as every line in the file is now a new line.
+Whenever possible, do a rename refactor in a separate PR.
 
 # Tests 
-
 ## Widget Tests 
+### DO have a single file for each widget being tested 
 
-### DO use the 'group' for the widget name and the 'test' to describe the expected behaviour. 
+### DO name widget test files as `<widgetname>_test.dart` 
 
-Eg. ...  
+### DO have all tests in a single file under a group named ('<widgetname>') 
+
+### DO use a test description that describes the behaviour being tested 
+- such that if the test passes, the expected behaviour is what occurred 
+- eg. 'updates switch when a positive data event arrives' 
+
+### DO use a test description that completes a sentence starting with '<widgetname>' 
+- in combination with the group name, the test description above will print: 
+  - `<widgetname> updates switch when a positive data event arrives` 
