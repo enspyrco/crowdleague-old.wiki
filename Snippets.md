@@ -1,8 +1,8 @@
 ```yaml
 {
     "import meta": {
-	    "prefix": "meta import",
-	    "body": [
+            "prefix": "meta import",
+            "body": [
             "import 'package:meta/meta.dart';",
       ],
       "description": "meta import"
@@ -31,8 +31,8 @@
     "reducer class": {
 	    "prefix": "reducer",
 	    "body": [
-            "class ${1}Reducer extends TypedReducer<AppState, ${1}> {",
-            "\t${1}Reducer() : super((state, action) => state.rebuild((b) => b..${1} = action.${1}));",
+            "class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Reducer extends TypedReducer<AppState, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> {",
+            "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Reducer() : super((state, action) => state.rebuild((b) => b..${1} = action.${1}));",
             "}",
 	  ],
 	  "description": "reducer class"
