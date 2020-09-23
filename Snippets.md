@@ -14,19 +14,19 @@
 	  ],
 	  "description": "extensions import"
     },
-    "middleware class": {
-	    "prefix": "mdlware",
-	    "body": [
-            "class ${1}Middleware extends TypedMiddleware<AppState, ${1}> {",
-            "\t${1}Middleware(${2}Service service) : super((store, action, next) async {",
+        "middleware class": {
+        "prefix": "mdlware",
+        "body": [
+            "class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Middleware extends TypedMiddleware<AppState, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> {",
+            "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Middleware(${1/(.*)/${1:/pascalcase}/g}Service ${1}Service) : super((store, action, next) async {",
             "\t\tnext(action);",
             "",
-            "\t\tfinal reaction = await service${3};",
+            "\t\tfinal reaction = await service${2};",
             "\t\tstore.dispatch(reaction);",
             "\t});",
             "}"
-	  ],
-	  "description": "middleware class"
+      ],
+      "description": "middleware class"
     },
     "reducer class": {
 	    "prefix": "reducer",
