@@ -1,3 +1,14 @@
+# Widget Tests 
+
+- what can happen? 
+  1. state change 
+  1. user interaction 
+
+- what should we test? 
+  1. UI 
+  1. actions dispatched 
+ 
+
 # Prototyping with Firebase Emulators 
 
 There is no emulator for `Auth`, `Storage`
