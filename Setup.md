@@ -35,7 +35,9 @@ npm install -g redux-devtools-cli
 redux-devtools --open
 ```
 
-3. Configure (should only need to do this once) 
+3. Configure 
+
+Under Settings (should only need to do this once) 
 
 <img width="424" alt="Screen Shot 2020-09-30 at 4 59 10 pm" src="https://user-images.githubusercontent.com/1059276/94653074-555dd300-033e-11eb-8057-f7fa5dfe77df.png">
 
