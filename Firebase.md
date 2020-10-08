@@ -1,6 +1,6 @@
 # Authentication 
 
-### Firebase Functions 
+### Cloud Functions for Authentication 
 
 We use functions to trigger on first sign in and save auth data to the firestore.
 
@@ -14,42 +14,13 @@ The Admin SDK calls our function with a UserRecord object:
 - [Getting Started - Sign in with Apple - Apple Developer](https://developer.apple.com/sign-in-with-apple/get-started/?cid=siwa-e-en-0008)
 
 
-# Storage 
 
-[Extend Cloud Storage with Cloud Functions  |  Firebase](https://firebase.google.com/docs/storage/extend-with-functions) 
+# Cloud Functions 
 
-## Download URLs
-
-There are several ways to get a download URL for a file in GCS, summarised in: 
-- [Get long lived download URLs in addition to SignedURLs · Issue #697 · googleapis/nodejs-storage > Answer from frankyn](https://github.com/googleapis/nodejs-storage/issues/697#issuecomment-610603232)
-- [node.js - Get Download URL from file uploaded with Cloud Functions for Firebase - Stack Overflow](https://stackoverflow.com/a/56010225/1992736)
-
-The options include: 
-- Public Download URLs using Object ACLs
-- Public Bucket using IAM
-- Refresh Signed URLs
-- Firebase Auth
-- Unguessable Names
-- Firebase DownloadTokens 
-  - potentially can be set during upload, see [here](https://github.com/firebase/firebase-admin-node/issues/694#issuecomment-583141427)
-
-### Profile Pic Download URLs 
-
-Currently we use buckets set to fine grained access control via ACLs and set each resized image to public when uploaded in our cloud function. This means the resized images can be accessed by anyone but the original image can only be accessed by the user that added it to `bucket/{userId}/{picId}`.
-
-From [Accessing public data](https://cloud.google.com/storage/docs/access-public-data) we can use `https://storage.googleapis.com/[BUCKET_NAME]/[OBJECT_NAME]` to access public files.
-
-### Buckets 
-
-[Key terms > Buckets  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/key-terms#buckets) 
-
-### Access 
-
-[Overview of access control  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/access-control) 
-
-[Accessing public data  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/access-public-data)
-
-# Functions 
+[How-to Guides  |  Cloud Functions Documentation  |  Google Cloud](https://cloud.google.com/functions/docs/how-to) > Calling Cloud Functions
+- [Google Cloud Firestore Triggers  |  Cloud Functions Documentation](https://cloud.google.com/functions/docs/calling/cloud-firestore)
+- [Google Cloud Storage Triggers  |  Cloud Functions Documentation](https://cloud.google.com/functions/docs/calling/storage) 
+- [Firebase Authentication Triggers  |  Cloud Functions Documentation](https://cloud.google.com/functions/docs/calling/firebase-auth) 
 
 We [Use TypeScript for Cloud Functions  |  Firebase](https://firebase.google.com/docs/functions/typescript) 
 
@@ -95,6 +66,45 @@ Firebase docs:
 - [Handling dependencies  |  Firebase](https://firebase.google.com/docs/functions/handle-dependencies)
 - [Optimizing networking  |  Firebase](https://firebase.google.com/docs/functions/networking)
 - [Tips & tricks  |  Firebase](https://firebase.google.com/docs/functions/tips)
+
+
+
+# Storage 
+
+[Extend Cloud Storage with Cloud Functions  |  Firebase](https://firebase.google.com/docs/storage/extend-with-functions) 
+
+## Download URLs
+
+There are several ways to get a download URL for a file in GCS, summarised in: 
+- [Get long lived download URLs in addition to SignedURLs · Issue #697 · googleapis/nodejs-storage > Answer from frankyn](https://github.com/googleapis/nodejs-storage/issues/697#issuecomment-610603232)
+- [node.js - Get Download URL from file uploaded with Cloud Functions for Firebase - Stack Overflow](https://stackoverflow.com/a/56010225/1992736)
+
+The options include: 
+- Public Download URLs using Object ACLs
+- Public Bucket using IAM
+- Refresh Signed URLs
+- Firebase Auth
+- Unguessable Names
+- Firebase DownloadTokens 
+  - potentially can be set during upload, see [here](https://github.com/firebase/firebase-admin-node/issues/694#issuecomment-583141427)
+
+### Profile Pic Download URLs 
+
+Currently we use buckets set to fine grained access control via ACLs and set each resized image to public when uploaded in our cloud function. This means the resized images can be accessed by anyone but the original image can only be accessed by the user that added it to `bucket/{userId}/{picId}`.
+
+From [Accessing public data](https://cloud.google.com/storage/docs/access-public-data) we can use `https://storage.googleapis.com/[BUCKET_NAME]/[OBJECT_NAME]` to access public files.
+
+### Buckets 
+
+[Key terms > Buckets  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/key-terms#buckets) 
+
+### Access 
+
+[Overview of access control  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/access-control) 
+
+[Accessing public data  |  Cloud Storage  |  Google Cloud](https://cloud.google.com/storage/docs/access-public-data)
+
+
 
 # Choosing a Location 
 
