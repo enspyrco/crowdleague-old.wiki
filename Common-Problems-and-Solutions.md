@@ -1,3 +1,12 @@
+## built_value source gen 
+
+### On Windows, build_runner sometimes misses files 
+
+I wonder if the background process is not giving up a lock on the files - you could try:
+
+1.  reboot to ensure nothing has a lock on any files
+
+2.  use only `flutter pub run build_runner **build**` (and only add `--delete-conflicting-outputs` as needed) 
 
 
 ## Match 
