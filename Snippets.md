@@ -1,20 +1,20 @@
 ```yaml
 {
     "import meta": {
-            "prefix": "meta import",
-            "body": [
+        "prefix": "meta import",
+        "body": [
             "import 'package:meta/meta.dart';",
       ],
       "description": "meta import"
     },
     "import extensions": {
-	    "prefix": "extensions import",
-	    "body": [
+        "prefix": "extensions import",
+        "body": [
             "import 'package:${WORKSPACE_NAME}/extensions/extensions.dart';",
-	  ],
-	  "description": "extensions import"
+      ],
+      "description": "extensions import"
     },
-        "middleware class": {
+    "middleware class": {
         "prefix": "mdlware",
         "body": [
             "class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Middleware extends TypedMiddleware<AppState, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> {",
@@ -29,17 +29,24 @@
       "description": "middleware class"
     },
     "reducer class": {
-	    "prefix": "reducer",
-	    "body": [
+        "prefix": "reducer",
+        "body": [
             "class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Reducer extends TypedReducer<AppState, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> {",
             "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Reducer() : super((state, action) => state.rebuild((b) => b..${1} = action.${1}));",
             "}",
-	  ],
-	  "description": "reducer class"
+      ],
+      "description": "reducer class"
     },
-	"built_value class": {
-	    "prefix": "blt_class",
-	    "body": [
+    "built_value fix": {
+        "prefix": "blt_fix",
+        "body": [
+            "factory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}({@required }) = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._;",
+        ],
+        "description": "dart built_value fix"
+    },
+    "built_value class": {
+        "prefix": "blt_class",
+        "body": [
             "library ${TM_FILENAME_BASE};",
             "",
             "import 'dart:convert';",
@@ -66,11 +73,11 @@
             "",
             "\tstatic ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} fromJson(String jsonString) =>",
             "\t\tserializers.deserializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, json.decode(jsonString));",
-			"",
+            "",
             "\tstatic Serializer<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> get serializer => _$${TM_FILENAME_BASE/([a-z]*)_+([a-z]*)/${1:/lower}${2:/capitalize}/g}Serializer;",
             "}"
-	  ],
-	  "description": "dart built_value class"
+        ],
+      "description": "dart built_value class"
     },
     "redux action": {
         "prefix": "blt_act",
@@ -102,13 +109,47 @@
             "",
             "\tstatic ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} fromJson(String jsonString) =>",
             "\t\tserializers.deserializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, json.decode(jsonString));",
-			"",
+            "",
             "\tstatic Serializer<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> get serializer => _$${TM_FILENAME_BASE/([a-z]*)_+([a-z]*)/${1:/lower}${2:/capitalize}/g}Serializer;",
             "",
             "\t@override",
             "\tString toString() => '${TM_FILENAME_BASE/(.*)/${1:/upcase}/g}';",
             "}",
-	  ],
+      ],
+    },
+    "redux empty action": {
+        "prefix": "blt_act_no_members",
+        "body": [
+            "library ${TM_FILENAME_BASE};",
+            "",
+            "import 'dart:convert';",
+            "",
+            "import 'package:built_value/built_value.dart';",
+            "import 'package:built_value/serializer.dart';",
+            "import 'package:${WORKSPACE_NAME}/actions/redux_action.dart';",
+            "import 'package:${WORKSPACE_NAME}/utils/serializers.dart';",
+            "",
+            "part '${TM_FILENAME_BASE}.g.dart';",
+            "",
+            "abstract class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} extends Object with ReduxAction implements Built<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Builder> {",
+            "",
+            "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._();",
+            "",
+            "\tfactory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}() = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._;",
+            "",
+            "\tObject toJson() =>",
+            "\t\tserializers.serializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, this);",
+            "",
+            "",
+            "\tstatic ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} fromJson(String jsonString) =>",
+            "\t\tserializers.deserializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, json.decode(jsonString));",
+            "",
+            "\tstatic Serializer<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> get serializer => _$${TM_FILENAME_BASE/([a-z]*)_+([a-z]*)/${1:/lower}${2:/capitalize}/g}Serializer;",
+            "",
+            "\t@override",
+            "\tString toString() => '${TM_FILENAME_BASE/(.*)/${1:/upcase}/g}';",
+            "}",
+        ],
     },
     "built_enum class": {
         "prefix": "blt_enum",
@@ -135,7 +176,7 @@
             "",
             "\tObject toJson() => serializers.serializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, this);",
             "}",
-	  ],
+        ],
     }
 }
 ```
