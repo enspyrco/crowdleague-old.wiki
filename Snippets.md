@@ -79,6 +79,38 @@
         ],
       "description": "dart built_value class"
     },
+    "built_value no-member class": {
+        "prefix": "blt_class_no_members",
+        "body": [
+            "library ${TM_FILENAME_BASE};",
+            "",
+            "import 'dart:convert';",
+            "",
+            "import 'package:${WORKSPACE_NAME}/utils/serializers.dart';",
+            "import 'package:built_value/built_value.dart';",
+            "import 'package:built_value/serializer.dart';",
+            "import 'package:meta/meta.dart';",
+            "",
+            "part '${TM_FILENAME_BASE}.g.dart';",
+            "",
+            "abstract class ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} implements Built<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}, ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}Builder> {",
+            "",
+            "\t${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._();",
+            "",
+            "\tfactory ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}() = _$${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}._;",
+            "",
+            "\tObject toJson() =>",
+            "\t\tserializers.serializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, this);",
+            "",
+            "",
+            "\tstatic ${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g} fromJson(String jsonString) =>",
+            "\t\tserializers.deserializeWith(${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}.serializer, json.decode(jsonString));",
+            "",
+            "\tstatic Serializer<${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/g}> get serializer => _$${TM_FILENAME_BASE/([a-z]*)_+([a-z]*)/${1:/lower}${2:/capitalize}/g}Serializer;",
+            "}"
+        ],
+      "description": "dart built_value class"
+    },
     "redux action": {
         "prefix": "blt_act",
         "body": [
@@ -117,7 +149,7 @@
             "}",
       ],
     },
-    "redux empty action": {
+    "redux no-member action": {
         "prefix": "blt_act_no_members",
         "body": [
             "library ${TM_FILENAME_BASE};",
