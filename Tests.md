@@ -14,7 +14,6 @@
   - expected behaviour incorrect user input 
   - expected behaviour on different state values that the widget uses 
   - expected behaviour on different kinds of valid output from services 
-  - expected behaviour when error is thrown by services 
   - navigation:
     - when errors occurs in the user flow, check appropriate action is dispatched to display Problem 
 
