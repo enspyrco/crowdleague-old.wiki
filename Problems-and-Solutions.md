@@ -1,3 +1,39 @@
+
+## testing 
+
+### Problem: verify that a stream is listened to in a certain way 
+
+Eg. `SignInWithAppleMiddleware` has the following:
+
+```
+authService.appleSignInStream.listen(store.dispatch);
+```
+
+We want to verify that the stream returned by the `authService`'s `appleSignInStream` getter is listened to, using the `store.dispatch` tear off. 
+
+Steps tried so far: 
+
+1. verify `authService.appleSignInStream.listen` is called
+
+When the `mockAuthService.appleSignInStream` is used to call `listen(...`, we get the following error:  
+
+> NoSuchMethodError (NoSuchMethodError: The getter 'listen' was called on null. 
+
+If we override the appleSignInStream getter in the MockAuthService to return a stream, we get:
+
+> StateError (Bad state: No method stub was called from within `when()`
+
+so we probably need to return a mock
+
+... I tried a few more things quickly that failed, but then realised this particular test was testing the implementation rather than testng at the boundary and ended up just stubbing the mock service to return a stream that emitted a particular action, then tested the service did indeed emit the action and the store did dispatch the same action.
+
+#### Potentially relevant references:
+
+- [testing - Mockito with functions in Dart - Stack Overflow](https://stackoverflow.com/questions/47714342/mockito-with-functions-in-dart)
+-  [Mock functions? - Issue #62 - dart-lang/mockito](https://github.com/dart-lang/mockito/issues/62)
+
+
+
 ## built_value source gen 
 
 ### build_runner is not seeing files (only seen on Windows so far) 
@@ -21,6 +57,7 @@
 5. remove any extra part files 
 
    - sometimes deleted part files will re-appear and cause problems (eg. when switching branches) 
+
 
 
 ## Match 
@@ -62,6 +99,8 @@ You can go to the relevant repo/bucket and delete the mentioned Certificate then
 - [How to Renew Cert for Fastlane Match | @samwize](https://samwize.com/2019/05/02/how-to-renew-cert-for-fastlane-match/) 
 - [What should I do with fastlane match after certificate revoked?](https://stackoverflow.com/a/37520536/1992736) 
 - [Provisioning profile 'xxxxxxx' is not available on the Developer Portal · Issue #4621 · fastlane/fastlane](https://github.com/fastlane/fastlane/issues/4621) 
+
+
 
 ## Building 
 
