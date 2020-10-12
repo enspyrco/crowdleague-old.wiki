@@ -1,6 +1,12 @@
 
 ## testing 
 
+### Problem: changes are happening but verify fails 
+
+One cause is when an asynchronous function result has not returned by the time the test reaches the verify call. 
+- try using `expectAsync1` and expect the changes inside the provided callback 
+  - see [test > Asynchronous Tests](https://pub.dev/packages/test#asynchronous-tests) 
+
 ### Problem: expect() reports the expected and actual values as being the same but fails 
 
 You may have objects that are equal in terms of state based equivalence but are being compared with identity based equivalence and so are not considered equal. 
