@@ -11,7 +11,6 @@
 - [Code gen with built_value](#code-gen-with-built-value)
 - [Local Firebase Emulators](#local-firebase-emulators)
 - [VS Code](#vs-code)
-  * [Snippets](#snippets)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
