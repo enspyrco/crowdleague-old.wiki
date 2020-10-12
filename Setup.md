@@ -57,23 +57,11 @@ open: "test_driver/firebase_emulators.dart" and Run
 
 ## VS Code 
 
-### Launch Configurations
+### Snippets 
 
-Add a `.vscode/launch.json` with the default contents, eg: 
-
-```yaml
-{
-    // Use IntelliSense to learn about possible attributes.
-    // Hover to view descriptions of existing attributes.
-    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "Main",
-            "request": "launch",
-            "type": "dart",
-            "program": "lib/main.dart"
-        }
-    ]
-}
-```
+We use snippets for creating built_value and redux classes: 
+- Copy the contents of the [Snippets](https://github.com/crowdleague/crowdleague/wiki/Snippets) page
+- Add our snippets to your dart snippets: 
+  - Hit > Command + p 
+  - Type: dart.json + enter 
+  - Paste the contents of the [Snippets](https://github.com/crowdleague/crowdleague/wiki/Snippets) page 
