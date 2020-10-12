@@ -1,7 +1,7 @@
 
 ## testing 
 
-### Problem: changes are happening but verify fails 
+### Problem: changes are definitely happening but verify fails 
 
 One cause is when an asynchronous function result has not returned by the time the test reaches the verify call. 
 - try using `expectAsync1` and expect the changes inside the provided callback 
