@@ -18,7 +18,7 @@ Potential solutions:
   - override == (and hashCode) 
 
 
-### Problem: verify that a stream is listened to in a certain way 
+### Problem: verifying that a stream is listened to fails 
 
 Eg. `SignInWithAppleMiddleware` has the following:
 
