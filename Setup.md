@@ -1,3 +1,112 @@
+# Table of Contents 
+
+- [Common Commands](#common-commands)
+- [Get Missing Files](#get-missing-files)
+- [Cloud Functions](#cloud-functions)
+- [Firebase Storage](#firebase-storage)
+- [Firestore Rules](#firestore-rules)
+- [Screenshots](#screenshots)
+- [App Icons](#app-icons)
+- [Redux Dev Tools](#redux-dev-tools)
+  * [remotedev-server](#-remotedev-server)
+  * [redux-devtools-cli](#-redux-devtools-cli)
+  * [Extra config for Android](#extra-config-for-android)
+  * [Run an integration test that uses the redux dev tools middleware](#run-an-integration-test-that-uses-the-redux-dev-tools-middleware)
+- [Code gen with built_value](#code-gen-with-built-value)
+- [Local Firebase Emulators](#local-firebase-emulators)
+- [VS Code](#vs-code)
+  * [Snippets](#snippets)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+## Common Commands 
+
+```sh
+flutter pub run build_runner watch --delete-conflicting-outputs
+remotedev --port 8000
+firebase emulators:start --import=test/data
+```
+
+
+## Get Missing Files
+
+If you are a contributor with access to our Firebase project you can just run: 
+```sh
+./.scripts/get-credentials.sh
+```
+
+Otherwise you will need to create your own Firebase project and add config files:
+
+- `android/app/google-services.json`
+- `ios/Runner/GoogleService-Info.plist`
+
+as specified in:
+
+- [Add Firebase to your Android project](https://firebase.google.com/docs/android/setup) 
+- [Add Firebase to your iOS project](https://firebase.google.com/docs/ios/setup)
+
+
+
+## Cloud Functions
+
+We use Cloud Functions for Firebase to automatically run backend code in response to events triggered by Firebase features, such as:
+
+- Initial Sign In
+- Changes to Firestore that should send an FCM
+
+The relevant code is all in `functions/`
+
+Setup
+
+```sh
+npm install
+```
+
+After making changes to `functions/src/index.ts`
+
+```sh
+firebase deploy --only functions
+```
+
+## Firebase Storage 
+
+```sh
+firebase deploy --only storage
+```
+
+## Firestore Rules 
+
+```sh
+firebase deploy --only firestore:rules
+```
+
+
+
+## Screenshots 
+
+To setup, follow the instructions in [screenshots | Dart Package](https://pub.dev/packages/screenshots) 
+
+The configuration file is `screenshots.yaml`
+
+You will need appropriately named emulators and the emulators may (shouldn't but may) need to be open.
+
+From the project dir, run: 
+
+```sh
+screeenshots
+```
+
+
+
+## App Icons 
+
+We use [flutter_launcher_icons](https://github.com/fluttercommunity/flutter_launcher_icons). To change the app icons, replace `assets/images/app-icon-large-white.png` and run: 
+
+```sh
+flutter pub run flutter_launcher_icons:main
+```
+
+
 
 ## Redux Dev Tools 
 
@@ -54,6 +163,31 @@ firebase emulators:start --import=test/data
 ```
 
 open: "test_driver/firebase_emulators.dart" and Run 
+
+
+
+## Code gen with built_value 
+
+After making changes to built_value classes run the builder to generate the new code:
+
+```sh
+flutter pub run build_runner build
+```
+or 
+```sh
+flutter pub run build_runner watch
+```
+
+
+
+## Local Firebase Emulators 
+
+Run the emulator suite: 
+```
+firebase emulators:start --import=test/data
+```
+
+
 
 ## VS Code 
 
