@@ -1,7 +1,7 @@
 
 ## testing 
 
-### Problem: using “expect” describes the expected and actual values as being the same but fails 
+### Problem: “expect” reports the expected and actual values as being the same but fails 
 
 You may have objects that are equal in terms of state based equivalence but are being compared with identity based equivalence and so are not considered equal. 
 
