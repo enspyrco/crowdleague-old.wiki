@@ -7,7 +7,16 @@
 - what should we test? 
   1. UI 
   1. actions dispatched 
- 
+
+- consider testing for: 
+  - layout errors x
+  - expected behaviour on correct user input 
+  - expected behaviour incorrect user input 
+  - expected behaviour on different state values that the widget uses 
+  - expected behaviour on different kinds of valid output from services 
+  - expected behaviour when error is thrown by services 
+  - navigation:
+    - when errors occurs in the user flow, check appropriate action is dispatched to display Problem 
 
 # Prototyping with Firebase Emulators 
 
