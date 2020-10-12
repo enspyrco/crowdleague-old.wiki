@@ -1,6 +1,17 @@
 
 ## testing 
 
+### Problem: using “expect” describes the expected and actual values as being the same but fails 
+
+You may have objects that are equal in terms of state based equivalence but are being compared with identity based equivalence and so are not considered equal. 
+
+Potential solutions: 
+- use the same object in the test doubles as in the test expect/verify calls 
+- use state based equivalence, eg:  
+  - use a built_value object 
+  - override == (and hashCode) 
+
+
 ### Problem: verify that a stream is listened to in a certain way 
 
 Eg. `SignInWithAppleMiddleware` has the following:
