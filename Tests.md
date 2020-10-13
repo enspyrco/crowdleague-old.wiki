@@ -1,17 +1,19 @@
 # Writing Widget Tests 
 
 - what can happen? 
-  1. state change 
-  1. user interaction 
+  1. redux state can change 
+  2. user can interact with widget
 
 - what should we test? 
-  1. UI 
-  1. actions dispatched 
+  1. that UI updates correctly
+  2. correct actions are dispatched 
+  3. layout errors (overflowing)
+     - manual test on small devices
+     - default flutter tester uses a small phone so should also pick up any overflow errors
 
 - consider testing for: 
-  - layout errors x
   - expected behaviour on correct user input 
-  - expected behaviour incorrect user input 
+  - expected behaviour incorrect user input (e.g input invalid credentials into text feild) 
   - expected behaviour on different state values that the widget uses 
   - expected behaviour on different kinds of valid output from services 
   - navigation:
