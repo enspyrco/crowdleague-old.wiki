@@ -1,19 +1,22 @@
 # Code Style 
 
-#### Follow [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style)
+### DO follow [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style)
+- any parts of Effective Dart we don't follow will be added here 
 
-#### [DO format your code using dartfmt](https://dart.dev/guides/language/effective-dart/style#do-format-your-code-using-dartfmt)
+### [DO format your code using dartfmt](https://dart.dev/guides/language/effective-dart/style#do-format-your-code-using-dartfmt) 
 
-#### Keep imports organised as per Effective Dart 
+### CONSIDER using an extension to run dartfmt on save 
+- see [Setup > IDEs](https://github.com/crowdleague/crowdleague/wiki/Setup#ides)
+
+### DO Keep imports organised as per Effective Dart 
 
 - [DO place “dart:” imports before other imports](https://dart.dev/guides/language/effective-dart/style#do-place-dart-imports-before-other-imports)
 - [DO place “package:” imports before relative imports](https://dart.dev/guides/language/effective-dart/style#do-place-package-imports-before-relative-imports) 
 - [DO specify exports in a separate section after all imports](https://dart.dev/guides/language/effective-dart/style#do-specify-exports-in-a-separate-section-after-all-imports)
 - [DO sort sections alphabetically](https://dart.dev/guides/language/effective-dart/style#do-sort-sections-alphabetically)
 
-#### CONSIDER using an extension to auto organise imports 
-
-- if using the VS Code Flutter extension, add setting: `"editor.codeActionsOnSave": { "source.organizeImports": true }`
+### CONSIDER using an extension to auto organise imports 
+- see [Setup > IDEs](https://github.com/crowdleague/crowdleague/wiki/Setup#ides)
 
 
 
@@ -32,12 +35,12 @@ Whenever possible, do a rename refactor in a separate PR.
 
 ## Naming (WIP) 
 
-#### Mocks 
+### Name Mocks as Mock 
 
 - a class (eg. Store) that extends Mock → MockStore 
   - local variables that hold mocks → mockStore 
 
-#### Test doubles other than mocks 
+### Name test-double types with their purpose and variables with 'test' 
 
 - name what the test double does, eg. StoreKeepsActions 
   - name local variables that hold other test doubles as (eg.) testStore 
