@@ -11,6 +11,18 @@ Whenever possible, do a rename refactor in a separate PR.
 
 # Tests 
 
+## Naming (WIP) 
+
+#### Mocks 
+
+- a class (eg. Store) that extends Mock → MockStore 
+  - local variables that hold mocks → mockStore 
+
+#### Test doubles other than mocks 
+
+- name what the test double does, eg. StoreKeepsActions 
+  - name local variables that hold other test doubles as (eg.) testStore 
+
 ## Widget Tests 
 
 ### DO have a single file for each widget being tested 
