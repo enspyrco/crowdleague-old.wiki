@@ -34,5 +34,6 @@ Whenever possible, do a rename refactor in a separate PR.
 ## Data classes 
 
 #### Models, enums and actions should all be data classes 
-- keep logic to the middleware & reducers 
+- keep logic to the middleware & reducers
 - converting to other types can be done with extensions 
+- it's important we stick to this as we don't test any of the models, enums or actions (and the corresponding coverage info is not included) 
