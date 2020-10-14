@@ -109,6 +109,8 @@ We are using [dart-redux-remote-devtools](https://github.com/MichaelMarner/dart-
 - the older but stable [remotedev-server](https://github.com/zalmoxisus/remotedev-server) 
 - the newer but (currently) buggier [redux-devtools-cli](https://github.com/reduxjs/redux-devtools/tree/master/packages/redux-devtools-cli) 
 
+There is also a [Redux DevTools VS Code extension](https://marketplace.visualstudio.com/items?itemName=jingkaizhao.vscode-redux-devtools) that looks really cool, but the [repo](https://github.com/jkzing/vscode-redux-devtools) looks like it hasn't been updated in a LONG time.
+
 ### [remotedev-server](https://github.com/zalmoxisus/remotedev-server) 
 
 1. Install 
