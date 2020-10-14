@@ -1,5 +1,6 @@
 # Table of Contents 
 
+- [IDEs](#ides)
 - [Common Commands](#common-commands)
 - [Get Missing Files](#get-missing-files)
 - [Cloud Functions](#cloud-functions)
@@ -13,6 +14,22 @@
 - [VS Code](#vs-code)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+## IDEs 
+
+### VS Code 
+
+[Set up an editor - Flutter > VS Code](https://flutter.dev/docs/get-started/editor?tab=vscode) 
+
+The extension is: [Dart-Code/Dart-Code: Dart and Flutter support for VS Code](https://github.com/Dart-Code/Dart-Code)
+
+#### Automatically format code with dartfmt 
+
+See [Code formatting - Flutter > Automatically Formatting Code in VS Code](https://flutter.dev/docs/development/tools/formatting#automatically-formatting-code-in-vs-code)
+
+> To automatically format code whenever you save a file, set the `editor.formatOnSave` setting to true.
+
+
 
 ## Common Commands 
 
