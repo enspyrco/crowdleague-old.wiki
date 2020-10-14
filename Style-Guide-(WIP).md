@@ -1,11 +1,18 @@
 # Contributing 
+
 ## PRs
-### DON'T hide changes in a sea of green
+
+### DON'T hide changes in a sea of green 
+
 #### Refactoring that includes file renames will hide your changes as every line in the file is now a new line.
 Whenever possible, do a rename refactor in a separate PR.
 
+
+
 # Tests 
+
 ## Widget Tests 
+
 ### DO have a single file for each widget being tested 
 
 ### DO name widget test files as `<widgetname>_test.dart` 
@@ -19,3 +26,13 @@ Whenever possible, do a rename refactor in a separate PR.
 ### DO use a test description that completes a sentence starting with '<widgetname>' 
 - in combination with the group name, the test description above will print: 
   - `<widgetname> updates switch when a positive data event arrives` 
+
+
+
+# Architecture 
+
+## Data classes 
+
+#### Models, enums and actions should all be data classes 
+- keep logic to the middleware & reducers 
+- converting to other types can be done with extensions 
