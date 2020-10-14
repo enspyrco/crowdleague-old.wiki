@@ -19,9 +19,10 @@
 
 ### VS Code 
 
-[Set up an editor - Flutter > VS Code](https://flutter.dev/docs/get-started/editor?tab=vscode) 
+To setup, follow: [Flutter > VS Code](https://flutter.dev/docs/get-started/editor?tab=vscode) 
 
 The extension is: [Dart-Code/Dart-Code: Dart and Flutter support for VS Code](https://github.com/Dart-Code/Dart-Code)
+- add the [recommended settings](https://dartcode.org/docs/recommended-settings/)
 
 #### Automatically format code with dartfmt 
 
@@ -29,6 +30,13 @@ See [Code formatting - Flutter > Automatically Formatting Code in VS Code](https
 
 > To automatically format code whenever you save a file, set the `editor.formatOnSave` setting to true.
 
+#### Automatically organise imports
+
+```yaml
+"editor.codeActionsOnSave": { 
+  "source.organizeImports": true 
+}
+```
 
 
 ## Common Commands 
