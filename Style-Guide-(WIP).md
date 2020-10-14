@@ -4,13 +4,16 @@
 
 #### [DO format your code using dartfmt](https://dart.dev/guides/language/effective-dart/style#do-format-your-code-using-dartfmt)
 
-#### Organised Imports 
-- follow [Effective Dart: Style | Dart](https://dart.dev/guides/language/effective-dart/style), ie: 
-  - [DO place “dart:” imports before other imports](https://dart.dev/guides/language/effective-dart/style#do-place-dart-imports-before-other-imports)
-  - [DO place “package:” imports before relative imports](https://dart.dev/guides/language/effective-dart/style#do-place-package-imports-before-relative-imports) 
-  - [DO specify exports in a separate section after all imports](https://dart.dev/guides/language/effective-dart/style#do-specify-exports-in-a-separate-section-after-all-imports)
-  - [DO sort sections alphabetically](https://dart.dev/guides/language/effective-dart/style#do-sort-sections-alphabetically)
-- CONSIDER using the VS Code Flutter extension and adding `"editor.codeActionsOnSave": { "source.organizeImports": true }`
+#### Keep imports organised as per Effective Dart 
+
+- [DO place “dart:” imports before other imports](https://dart.dev/guides/language/effective-dart/style#do-place-dart-imports-before-other-imports)
+- [DO place “package:” imports before relative imports](https://dart.dev/guides/language/effective-dart/style#do-place-package-imports-before-relative-imports) 
+- [DO specify exports in a separate section after all imports](https://dart.dev/guides/language/effective-dart/style#do-specify-exports-in-a-separate-section-after-all-imports)
+- [DO sort sections alphabetically](https://dart.dev/guides/language/effective-dart/style#do-sort-sections-alphabetically)
+
+#### CONSIDER using an extension to auto organise imports 
+
+- if using the VS Code Flutter extension, add setting: `"editor.codeActionsOnSave": { "source.organizeImports": true }`
 
 
 
