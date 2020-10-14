@@ -1,3 +1,13 @@
+# Programming Techniques
+
+## Defensive Programming 
+
+### DO use [assert](https://dart.dev/guides/language/language-tour#assert) to verify invariants 
+
+The [style guide for the Flutter repo](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#use-asserts-liberally-to-detect-contract-violations-and-verify-invariants) says to
+> use-asserts-liberally-to-detect-contract-violations-and-verify-invariants
+
+
 # Code Style 
 
 ### DO follow [Effective Dart: Style](https://dart.dev/guides/language/effective-dart/style)
