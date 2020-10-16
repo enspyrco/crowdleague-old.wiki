@@ -34,9 +34,10 @@ The [style guide for the Flutter repo](https://github.com/flutter/flutter/wiki/S
 
 ## PRs
 
-### DO name PRs with issue number(s) and what was done 
+### DO name PRs with issue number(s) and brief summary of what was done 
 
 #### If the PR fixes issues name it as i<num>: What was done 
+- keep "What was done" as short as possible while still making sense (so the commit history is as readable as possible)
 
 ### AVOID hiding changes in a sea of green 
 
