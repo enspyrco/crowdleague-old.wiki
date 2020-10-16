@@ -28,6 +28,9 @@ The [style guide for the Flutter repo](https://github.com/flutter/flutter/wiki/S
 ### CONSIDER using an extension to auto organise imports 
 - see [Setup > IDEs](https://github.com/crowdleague/crowdleague/wiki/Setup#ides)
 
+### AVOID pushing TODOs to `dev` 
+- feel free to add TODOs as you work on a branch but create a issue rather than include a TODO when you make PR 
+
 
 
 # Contributing 
