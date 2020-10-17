@@ -28,8 +28,14 @@ The [style guide for the Flutter repo](https://github.com/flutter/flutter/wiki/S
 ### CONSIDER using an extension to auto organise imports 
 - see [Setup > IDEs](https://github.com/crowdleague/crowdleague/wiki/Setup#ides)
 
-### AVOID pushing TODOs to `dev` 
+### AVOID TODOs to `dev` 
 - feel free to add TODOs as you work on a branch but create a issue rather than include a TODO when you make PR 
+
+### AVOID unnecessary variables 
+- where assigning an object does not add clarity and is not needed for accessing the object later, just declare the object where it is used 
+  - eg. in widget tests, don't create an extra variable for AppState.init() 
+- where an object doesn't take part in a test don't create one 
+  - eg. set the reducer to null when creating a mock store in widget tests rather than use the appReducer 
 
 
 
