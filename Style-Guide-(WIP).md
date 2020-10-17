@@ -28,6 +28,13 @@ The [style guide for the Flutter repo](https://github.com/flutter/flutter/wiki/S
 ### CONSIDER using an extension to auto organise imports 
 - see [Setup > IDEs](https://github.com/crowdleague/crowdleague/wiki/Setup#ides)
 
+### DO put every widget in a separate file
+- using the folder structure to find the widget you want becomes a lot easier 
+
+### DO collect widgets that are only used by a single composing widget into a folder with the composing widget's name 
+
+### DO collect shared widgets in a folder called 'shared' 
+
 ### AVOID TODOs to `dev` 
 - feel free to add TODOs as you work on a branch but create a issue rather than include a TODO when you make PR 
 
