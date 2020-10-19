@@ -215,9 +215,6 @@ firebase emulators:start --import=test/data
 
 ### Snippets 
 
-We use snippets for creating built_value and redux classes: 
-- Copy the contents of the [Snippets](https://github.com/crowdleague/crowdleague/wiki/Snippets) page
-- Add our snippets to your dart snippets: 
-  - Hit > Command + p 
-  - Type: dart.json + enter 
-  - Paste the contents of the [Snippets](https://github.com/crowdleague/crowdleague/wiki/Snippets) page 
+We use snippets for creating built_value and redux classes.  
+
+The snippets file is is located at: `.vscode/redux.code-snippets`
