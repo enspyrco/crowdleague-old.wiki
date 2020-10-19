@@ -186,6 +186,11 @@ firebase emulators:start --import=test/data
 
 open: "test_driver/firebase_emulators.dart" and Run 
 
+### Using the new redux devtools cli 
+
+The latest version of the rdt server is working but still problematic, see [MichaelMarner/dart-redux-remote-devtools#30](https://github.com/MichaelMarner/dart-redux-remote-devtools/pull/30)
+  - for now we are using the older version but continue to experiment 
+
 
 
 ## Code gen with built_value 
