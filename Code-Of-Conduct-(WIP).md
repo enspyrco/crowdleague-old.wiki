@@ -24,7 +24,7 @@ PREFER using Asana over email
 
 #### Standups
 - goal is to get the team up to speed on where you are in your workflow. And identify anything blocking you.
-- with the goal of 2 not having a discussion wasting anyones time
+- with the goal of preventing discussions that could waste someones time
   - try to push any discussions to post-standup 
   - all team members please feel free to transform into stand up police should a discussion that is wasting your time erupt
     - stand up police have all rights to flag conversations as post-standup items
