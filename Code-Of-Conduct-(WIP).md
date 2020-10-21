@@ -8,9 +8,19 @@ TODO: copy relevant items from [Code Of Conduct (WIP) · Adventures-In/Adventure
 - Announce your changes (we can automate this) 
 - Disagreements should be discussed in Team Discussions 
 
-### 
+### PRs 
+
+#### Treat PRs as the start of a process, not the end 
+
+- When you finish a PR you have setup the next stage, which is a collaborative process. 
+
+#### Reviewing a PR is a collaboration, not gatekeeping 
+
+- When reviewing a PR, if you have a suggestion, try creating a new branch off the PR branch and putting up a PR with your changes. 
+- Try to create a collaborative spirit. 
 
 ALWAYS close loops 
+
 - when something lands in your space (eg. someone asks a question or suggests an action) try to identify any open loops and close them: 
   - acknowledge receipt ASAP 
   - create a task/issue to track (and link back to the original interaction if possible) 
