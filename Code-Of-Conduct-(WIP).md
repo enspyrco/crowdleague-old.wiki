@@ -1,5 +1,15 @@
 TODO: copy relevant items from [Code Of Conduct (WIP) · Adventures-In/Adventures-In Wiki](https://github.com/Adventures-In/Adventures-In/wiki/Code-Of-Conduct-(WIP))
 
+### Intro 
+
+#### Process for updating wiki 
+
+- Everyone can edit 
+- Announce your changes (we can automate this) 
+- Disagreements should be discussed in Team Discussions 
+
+### 
+
 ALWAYS close loops 
 - when something lands in your space (eg. someone asks a question or suggests an action) try to identify any open loops and close them: 
   - acknowledge receipt ASAP 
