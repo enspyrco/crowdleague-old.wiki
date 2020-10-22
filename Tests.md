@@ -13,11 +13,18 @@
 
 - consider testing for: 
   - expected behaviour on correct user input 
-  - expected behaviour incorrect user input (e.g input invalid credentials into text feild) 
+  - expected behaviour incorrect user input (e.g input invalid credentials into text field) 
   - expected behaviour on different state values that the widget uses 
   - expected behaviour on different kinds of valid output from services 
   - navigation:
     - when errors occurs in the user flow, check appropriate action is dispatched to display Problem 
+
+
+
+# Writing Middleware Tests 
+
+- Consider using the `DispatchVerifyingStore`, which ...
+
 
 # Prototyping with Firebase Emulators 
 
