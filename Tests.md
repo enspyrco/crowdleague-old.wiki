@@ -23,8 +23,19 @@
 
 # Writing Middleware Tests 
 
-- Consider using the `DispatchVerifyingStore`, which ...
-
+1. Consider using the `DispatchVerifyingStore`, which:
+   - has no middleware or reducers 
+   - can be used to verify the actions that were dispatched
+2. If the middleware uses services, find or create mock versions that can be used to verify function calls and/or provide stubbed responses 
+3. Create the Middleware Under Test object
+```Dart
+final mut = ObserveAuthStateMiddleware(mockAuthService);
+```
+4. Invoke the Middleware Under Test with the dispatch verifying store an empty NextDispatcher (the last parameter) 
+```Dart
+await mut(dispatchVerifyingStore, ObserveAuthState(), (_) => null);
+```
+5. Verify that the middleware dispatched any expected actions and the expected service functions were called
 
 # Prototyping with Firebase Emulators 
 
