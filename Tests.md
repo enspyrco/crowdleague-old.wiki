@@ -31,7 +31,7 @@
 ```Dart
 final mut = ObserveAuthStateMiddleware(mockAuthService);
 ```
-4. Invoke the Middleware Under Test with the dispatch verifying store an empty NextDispatcher (the last parameter) 
+4. Invoke the Middleware Under Test with the dispatch verifying store, the relevant action and an empty NextDispatcher (the last parameter) 
 ```Dart
 await mut(dispatchVerifyingStore, ObserveAuthState(), (_) => null);
 ```
