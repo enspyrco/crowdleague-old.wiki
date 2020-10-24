@@ -45,7 +45,7 @@ await mut(dispatchVerifyingStore, ObserveAuthState(), (_) => null);
 
 See: [An introduction to integration testing - Flutter](https://flutter.dev/docs/cookbook/testing/integration/introduction) 
 
-#### Integration Tests are wither `mocked` out or end to end (`e2e`) tests  
+#### Integration Tests are either `mocked` out or end to end (`e2e`) tests  
 
 #### Debugging 
 
