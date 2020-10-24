@@ -1,13 +1,21 @@
+# General Principals 
+
+All tests should follow the principal of black box testing, see: [What is BLACK Box Testing? Techniques, Example & Types](https://www.guru99.com/black-box-testing.html)
+
+
+
 # Writing Widget Tests 
 
-- what can happen? 
+- what can happen in terms of input, ie. what should we change? 
   1. redux state can change 
-  2. user can interact with widget
+  2. user can interact with widgets 
 
-- what should we test? 
-  1. that UI updates correctly
-  2. correct actions are dispatched 
-  3. layout errors (overflowing)
+- what can happen in terms of output, ie. what should we expect? 
+  1. that UI updates to a certain state 
+  2. expected actions are dispatched 
+
+- run tests in different contexts to ensure nothing goes wrong
+  - eg. layout errors (overflowing) 
      - manual test on small devices
      - default flutter tester uses a small phone so should also pick up any overflow errors
 
