@@ -21,7 +21,9 @@
 
 
 
-# Writing Middleware Tests 
+# Writing Unit Tests 
+
+## Writing Middleware Tests  
 
 1. Consider using the `DispatchVerifyingStore`, which:
    - has no middleware or reducers 
@@ -36,6 +38,22 @@ final mut = ObserveAuthStateMiddleware(mockAuthService);
 await mut(dispatchVerifyingStore, ObserveAuthState(), (_) => null);
 ```
 5. Verify that the middleware dispatched any expected actions and the expected service functions were called
+
+
+
+# Writing Integration Tests 
+
+See: [An introduction to integration testing - Flutter](https://flutter.dev/docs/cookbook/testing/integration/introduction) 
+
+#### Integration Tests are wither `mocked` out or end to end (`e2e`) tests  
+
+#### Debugging 
+
+There is a way to debug the integration tests but the method that has previously worked for me stopped working so 
+- let's look into how to debug integration tests 
+- in the meantime just use the cli to run the tests 
+
+
 
 # Prototyping with Firebase Emulators 
 
