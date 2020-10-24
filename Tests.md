@@ -55,6 +55,13 @@ See: [An introduction to integration testing - Flutter](https://flutter.dev/docs
 
 #### Integration Tests are either `mocked` out or end to end (`e2e`) tests  
 
+One aim is to be testing parts of the app that we cannot test without being on a real device (eg. tests that access services that wrap plugins) 
+- but wherever possible, avoid flakiness by mocking out services (which is a contradiction, but the firebase emulators help a lot) 
+
+#### Write minimal integration tests 
+
+Consider whether the integration test could be done with a widget test and if the answer is yes (and if the integration test is a lot of work) the widget test might be enough. 
+
 #### Debugging 
 
 There is a way to debug the integration tests but the method that has previously worked for me stopped working so 
