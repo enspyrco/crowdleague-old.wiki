@@ -1,5 +1,13 @@
 
-## testing 
+## Toolchain 
+
+### Problem: firebase emulator won't start, with "port already listened to" error
+
+```sh
+lsof -ti tcp:8080 | xargs kill
+```
+
+## Testing 
 
 ### Problem: changes are definitely happening but verify fails 
 
