@@ -92,6 +92,9 @@ Whenever possible, do a rename refactor in a separate PR.
 - in combination with the group name, the test description above will print: 
   - `<widgetname> updates switch when a positive data event arrives` 
 
+### CONSIDER splitting up widget tests that change the app state 
+- if a widget test changes the app state from the initial state, it might be an indication that the test could be split up into multiple tests 
+
 
 
 # Architecture 
