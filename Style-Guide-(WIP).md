@@ -88,7 +88,7 @@ Whenever possible, do a rename refactor in a separate PR.
 - such that if the test passes, the expected behaviour is what occurred 
 - eg. 'updates switch when a positive data event arrives' 
 
-### DO use a test description that completes a sentence starting with '<widgetname>' 
+### DO use a test description that completes a sentence starting with '\<widgetname\>' 
 - in combination with the group name, the test description above will print: 
   - `<widgetname> updates switch when a positive data event arrives` 
 
