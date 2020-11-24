@@ -1,5 +1,6 @@
 # Table of Contents 
 
+- [Flutter](#flutter)
 - [IDEs](#ides)
 - [Common Commands](#common-commands)
 - [Get Missing Files](#get-missing-files)
@@ -14,6 +15,12 @@
 - [VS Code](#vs-code)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+## Flutter
+
+Project contributions happen on the Flutter dev channel
+
+To switch channels run `flutter channel dev` then `flutter upgrade`
 
 ## IDEs 
 
