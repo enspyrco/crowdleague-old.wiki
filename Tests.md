@@ -72,7 +72,7 @@ There is a way to debug the integration tests but the method that has previously
 
 # Prototyping with Firebase Emulators 
 
-There is no emulator for `Auth`, `Storage`
+There is no emulator for `Storage` (and the FlutterFire plugin hasn't caught up to adding the new Auth emulator) 
 
 The app will still continue to communicate with production Firebase services when emulators are not available or configured.
 
@@ -81,6 +81,10 @@ The app will still continue to communicate with production Firebase services whe
 - [Connect your app and start prototyping  |  Firebase](https://firebase.google.com/docs/emulator-suite/connect_and_prototype?database=Firestore) 
 - [Install, configure and integrate Local Emulator Suite  |  Firebase](https://firebase.google.com/docs/emulator-suite/install_and_configure) 
 
+## Cloud Functions 
+
+In order to test the authorization process with emulated cloud functions, update the file `functions/src/project_credentials.json` so the "redirect_url" directs back to the emulator:
+> "redirect_url": "http://localhost:5001/the-process-tool/us-central1/exchangeWithGoogle"
 
 
 # Testing Firestore Security Rules 
